@@ -1,0 +1,2467 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="burgundy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FINAL REVISION WORKSHEET - CHEMISTRY | Grade 11 Advance</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       CSS VARIABLES & THEME SYSTEM (DEFAULT: BURGUNDY)
+       ========================================================================== */
+    :root,
+    [data-theme="burgundy"] {
+      --bg-base: #160409;
+      --bg-surface: #23070f;
+      --bg-elevated: #2f0a15;
+      --bg-card: rgba(45, 10, 20, 0.85);
+      --border-subtle: rgba(212, 175, 55, 0.22);
+      --border-strong: rgba(212, 175, 55, 0.55);
+      --primary: #7a142d;
+      --primary-hover: #961938;
+      --accent: #d4af37;
+      --accent-soft: rgba(212, 175, 55, 0.16);
+      --text-main: #fdf6f7;
+      --text-muted: #d4b8be;
+      --text-inverse: #160409;
+      --success: #22c55e;
+      --success-bg: rgba(34, 197, 94, 0.15);
+      --danger: #f43f5e;
+      --danger-bg: rgba(244, 63, 94, 0.16);
+      --shadow-glow: 0 20px 50px -15px rgba(122, 20, 45, 0.65);
+    }
+
+    [data-theme="white"] {
+      --bg-base: #f4f6f9;
+      --bg-surface: #ffffff;
+      --bg-elevated: #eef2f6;
+      --bg-card: rgba(255, 255, 255, 0.94);
+      --border-subtle: rgba(15, 23, 42, 0.12);
+      --border-strong: rgba(37, 99, 235, 0.45);
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.1);
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-inverse: #ffffff;
+      --success: #16a34a;
+      --success-bg: rgba(22, 163, 74, 0.12);
+      --danger: #dc2626;
+      --danger-bg: rgba(220, 38, 38, 0.12);
+      --shadow-glow: 0 20px 45px -15px rgba(15, 23, 42, 0.12);
+    }
+
+    [data-theme="black"] {
+      --bg-base: #050507;
+      --bg-surface: #0d0e12;
+      --bg-elevated: #16181f;
+      --bg-card: rgba(18, 20, 27, 0.9);
+      --border-subtle: rgba(255, 255, 255, 0.11);
+      --border-strong: rgba(56, 189, 248, 0.5);
+      --primary: #0284c7;
+      --primary-hover: #0369a1;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-inverse: #050507;
+      --success: #10b981;
+      --success-bg: rgba(16, 185, 129, 0.15);
+      --danger: #f43f5e;
+      --danger-bg: rgba(244, 63, 94, 0.15);
+      --shadow-glow: 0 20px 50px -15px rgba(56, 189, 248, 0.22);
+    }
+
+    [data-theme="blue"] {
+      --bg-base: #071326;
+      --bg-surface: #0c1e3a;
+      --bg-elevated: #132c52;
+      --bg-card: rgba(16, 37, 70, 0.88);
+      --border-subtle: rgba(96, 165, 250, 0.22);
+      --border-strong: rgba(96, 165, 250, 0.55);
+      --primary: #2563eb;
+      --primary-hover: #3b82f6;
+      --accent: #60a5fa;
+      --accent-soft: rgba(96, 165, 250, 0.16);
+      --text-main: #eff6ff;
+      --text-muted: #93c5fd;
+      --text-inverse: #071326;
+      --success: #34d399;
+      --success-bg: rgba(52, 211, 153, 0.16);
+      --danger: #fb7185;
+      --danger-bg: rgba(251, 113, 133, 0.16);
+      --shadow-glow: 0 20px 50px -15px rgba(37, 99, 235, 0.45);
+    }
+
+    [data-theme="green"] {
+      --bg-base: #051711;
+      --bg-surface: #0a261d;
+      --bg-elevated: #11382b;
+      --bg-card: rgba(14, 46, 36, 0.88);
+      --border-subtle: rgba(52, 211, 153, 0.22);
+      --border-strong: rgba(52, 211, 153, 0.55);
+      --primary: #059669;
+      --primary-hover: #10b981;
+      --accent: #34d399;
+      --accent-soft: rgba(52, 211, 153, 0.16);
+      --text-main: #ecfdf5;
+      --text-muted: #a7f3d0;
+      --text-inverse: #051711;
+      --success: #4ade80;
+      --success-bg: rgba(74, 222, 128, 0.16);
+      --danger: #fb7185;
+      --danger-bg: rgba(251, 113, 133, 0.16);
+      --shadow-glow: 0 20px 50px -15px rgba(5, 150, 105, 0.45);
+    }
+
+    [data-theme="purple"] {
+      --bg-base: #130722;
+      --bg-surface: #1e0d36;
+      --bg-elevated: #2b144d;
+      --bg-card: rgba(36, 17, 64, 0.88);
+      --border-subtle: rgba(192, 132, 252, 0.24);
+      --border-strong: rgba(192, 132, 252, 0.55);
+      --primary: #7c3aed;
+      --primary-hover: #8b5cf6;
+      --accent: #c084fc;
+      --accent-soft: rgba(192, 132, 252, 0.16);
+      --text-main: #faf5ff;
+      --text-muted: #d8b4fe;
+      --text-inverse: #130722;
+      --success: #34d399;
+      --success-bg: rgba(52, 211, 153, 0.16);
+      --danger: #fb7185;
+      --danger-bg: rgba(251, 113, 133, 0.16);
+      --shadow-glow: 0 20px 50px -15px rgba(124, 58, 237, 0.48);
+    }
+
+    /* ==========================================================================
+       GLOBAL STYLES & SMOOTH ANIMATIONS
+       ========================================================================== */
+    * {
+      box-sizing: border-box;
+      transition: background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  color 0.25s ease;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-base);
+      color: var(--text-main);
+      margin: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 15% 15%, var(--accent-soft) 0%, transparent 45%),
+        radial-gradient(circle at 85% 85%, var(--accent-soft) 0%, transparent 45%);
+    }
+
+    body.font-large {
+      font-size: 1.12rem;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Floating Molecular Particles on Hero */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-22px) rotate(8deg); }
+    }
+    @keyframes floatReverse {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(18px) rotate(-8deg); }
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.7; }
+      70% { transform: scale(1.18); opacity: 0; }
+      100% { transform: scale(1.18); opacity: 0; }
+    }
+    @keyframes heroFadeUp {
+      from { opacity: 0; transform: translateY(28px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes heroExit {
+      0% { opacity: 1; transform: scale(1) translateY(0); filter: blur(0px); }
+      100% { opacity: 0; transform: scale(1.06) translateY(-40px); filter: blur(8px); }
+    }
+    @keyframes workspaceEnter {
+      0% { opacity: 0; transform: translateY(35px) scale(0.98); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Question Card Transitions */
+    @keyframes slideInRight {
+      0% { opacity: 0; transform: translateX(42px) scale(0.985); }
+      100% { opacity: 1; transform: translateX(0) scale(1); }
+    }
+    @keyframes slideInLeft {
+      0% { opacity: 0; transform: translateX(-42px) scale(0.985); }
+      100% { opacity: 1; transform: translateX(0) scale(1); }
+    }
+    @keyframes slideOutLeft {
+      0% { opacity: 1; transform: translateX(0) scale(1); }
+      100% { opacity: 0; transform: translateX(-42px) scale(0.985); }
+    }
+    @keyframes slideOutRight {
+      0% { opacity: 1; transform: translateX(0) scale(1); }
+      100% { opacity: 0; transform: translateX(42px) scale(0.985); }
+    }
+    @keyframes popSelect {
+      0% { transform: scale(1); }
+      40% { transform: scale(0.985); }
+      100% { transform: scale(1); }
+    }
+
+    .animate-float-1 { animation: floatSlow 7s ease-in-out infinite; }
+    .animate-float-2 { animation: floatReverse 9s ease-in-out infinite; }
+    .animate-hero-in { animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .animate-hero-out { animation: heroExit 0.55s cubic-bezier(0.7, 0, 0.84, 0) forwards; }
+    .animate-workspace-in { animation: workspaceEnter 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+    .q-slide-in-next { animation: slideInRight var(--anim-speed, 0.36s) cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .q-slide-in-prev { animation: slideInLeft var(--anim-speed, 0.36s) cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .q-slide-out-next { animation: slideOutLeft calc(var(--anim-speed, 0.36s) * 0.65) cubic-bezier(0.7, 0, 0.84, 0) forwards; }
+    .q-slide-out-prev { animation: slideOutRight calc(var(--anim-speed, 0.36s) * 0.65) cubic-bezier(0.7, 0, 0.84, 0) forwards; }
+
+    /* Interactive Option Card */
+    .option-card {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 1rem;
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+                  border-color 0.2s ease,
+                  background-color 0.25s ease,
+                  box-shadow 0.2s ease;
+    }
+    .option-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      box-shadow: 0 10px 25px -10px rgba(0, 0, 0, 0.35);
+    }
+    .option-card.selected {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      animation: popSelect 0.28s ease;
+    }
+    .option-card.correct {
+      border-color: var(--success) !important;
+      background: var(--success-bg) !important;
+    }
+    .option-card.incorrect {
+      border-color: var(--danger) !important;
+      background: var(--danger-bg) !important;
+    }
+
+    /* Start Button Pulse */
+    .start-btn-wrapper {
+      position: relative;
+      display: inline-flex;
+    }
+    .start-btn-wrapper::before {
+      content: "";
+      position: absolute;
+      inset: -4px;
+      border-radius: 9999px;
+      border: 2px solid var(--accent);
+      animation: pulseRing 2.2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+      pointer-events: none;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: var(--bg-base); }
+    ::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 999px; }
+
+    /* Print Mode for Study Sheet */
+    @media print {
+      body { background: #fff !important; color: #000 !important; }
+      .no-print { display: none !important; }
+      #printReportArea { display: block !important; color: #000 !important; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-400 selection:text-black">
+
+  <!-- ========================================================================
+       PERSISTENT TOP-RIGHT SETTINGS BUTTON & QUICK CONTROLS
+       ======================================================================== -->
+  <div class="fixed top-4 right-4 z-50 flex items-center gap-2 no-print">
+    <button id="btnOpenFormula" onclick="toggleDrawer('formulaDrawer')"
+      class="hidden items-center gap-2 px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold backdrop-blur-md shadow-lg hover:scale-105 active:scale-95 transition-transform"
+      style="background: var(--bg-card); border-color: var(--border-subtle); color: var(--text-main);"
+      title="Formula Sheet & pH Calculator (Press F)">
+      <svg class="w-4 h-4" style="color: var(--accent);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+      </svg>
+      <span class="hidden sm:inline">Formulas & pH Calc</span>
+    </button>
+
+    <button id="btnOpenLab" onclick="toggleDrawer('labModal')"
+      class="hidden items-center gap-2 px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold backdrop-blur-md shadow-lg hover:scale-105 active:scale-95 transition-transform"
+      style="background: var(--bg-card); border-color: var(--border-subtle); color: var(--text-main);"
+      title="Interactive Titration & Buffer Lab (Press L)">
+      <svg class="w-4 h-4" style="color: var(--accent);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+      </svg>
+      <span class="hidden sm:inline">Titration Lab</span>
+    </button>
+
+    <button id="btnSettings" onclick="toggleDrawer('settingsModal')"
+      class="group flex items-center gap-2 px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold backdrop-blur-md shadow-lg hover:scale-105 active:scale-95 transition-all"
+      style="background: var(--bg-card); border-color: var(--border-strong); color: var(--text-main);"
+      aria-label="Open Settings">
+      <svg class="w-4 h-4 transition-transform duration-500 group-hover:rotate-90" style="color: var(--accent);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+      </svg>
+      <span>Settings</span>
+    </button>
+  </div>
+
+  <!-- ========================================================================
+       FRONT PAGE (HERO LANDING SCREEN)
+       ======================================================================== -->
+  <section id="landingScreen" class="relative min-h-screen flex flex-col items-center justify-center px-4 py-12 overflow-hidden">
+    <!-- Floating Decorative Chemistry Atoms & Ions -->
+    <div class="pointer-events-none absolute inset-0 overflow-hidden opacity-25">
+      <div class="animate-float-1 absolute top-16 left-[10%] px-4 py-2 rounded-2xl border mono text-sm font-bold"
+        style="border-color: var(--accent); color: var(--accent);">
+        H<sub>3</sub>O<sup>+</sup> + OH<sup>−</sup> ⇌ 2H<sub>2</sub>O
+      </div>
+      <div class="animate-float-2 absolute bottom-24 left-[14%] px-4 py-2 rounded-2xl border mono text-sm font-bold"
+        style="border-color: var(--accent); color: var(--accent);">
+        pH = pK<sub>a</sub> + log([A<sup>−</sup>]/[HA])
+      </div>
+      <div class="animate-float-2 absolute top-28 right-[12%] px-4 py-2 rounded-2xl border mono text-sm font-bold"
+        style="border-color: var(--accent); color: var(--accent);">
+        K<sub>w</sub> = K<sub>a</sub> × K<sub>b</sub> = 1.0 × 10<sup>−14</sup>
+      </div>
+      <div class="animate-float-1 absolute bottom-20 right-[15%] px-4 py-2 rounded-2xl border mono text-sm font-bold"
+        style="border-color: var(--accent); color: var(--accent);">
+        M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub>
+      </div>
+      <!-- Benzene SVG Outline -->
+      <svg class="animate-float-1 absolute top-1/3 left-[6%] w-28 h-28" style="color: var(--accent);" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+        <polygon points="50,8 88,30 88,70 50,92 12,70 12,30" />
+        <circle cx="50" cy="50" r="22" />
+      </svg>
+      <svg class="animate-float-2 absolute bottom-1/3 right-[7%] w-32 h-32" style="color: var(--accent);" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+        <polygon points="50,8 88,30 88,70 50,92 12,70 12,30" />
+        <line x1="50" y1="16" x2="80" y2="33" />
+        <line x1="80" y1="67" x2="50" y2="84" />
+        <line x1="20" y1="67" x2="20" y2="33" />
+      </svg>
+    </div>
+
+    <!-- Main Hero Content Card -->
+    <div id="heroContent" class="animate-hero-in relative z-10 max-w-3xl w-full text-center p-8 sm:p-14 rounded-3xl border backdrop-blur-xl"
+      style="background: var(--bg-card); border-color: var(--border-subtle); box-shadow: var(--shadow-glow);">
+
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide uppercase mb-6 border"
+        style="background: var(--accent-soft); border-color: var(--border-strong); color: var(--accent);">
+        <span>Al Kamal American International School - Al Azra</span>
+        <span>•</span>
+        <span>Grade 11 Advance</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl md:text-6xl font-black tracking-tight leading-tight mb-5"
+        style="color: var(--text-main);">
+        FINAL REVISION WORKSHEET - CHEMISTRY
+      </h1>
+
+      <p class="text-base sm:text-lg max-w-2xl mx-auto mb-8 leading-relaxed" style="color: var(--text-muted);">
+        Unit 7, Chapter 18: <strong style="color: var(--text-main);">Acids &amp; Bases</strong> — Complete 67-Question Interactive Mastery Suite covering Acid/Base Strengths, Neutralization &amp; Titrations, and Buffers.
+      </p>
+
+      <!-- Syllabus Pills -->
+      <div class="flex flex-wrap justify-center gap-2.5 mb-10 text-xs sm:text-sm font-medium">
+        <span class="px-3.5 py-1.5 rounded-xl border" style="background: var(--bg-surface); border-color: var(--border-subtle);">
+          Part A: 37 MCQs (Keyboard 1–4)
+        </span>
+        <span class="px-3.5 py-1.5 rounded-xl border" style="background: var(--bg-surface); border-color: var(--border-subtle);">
+          Part B: 30 Free-Response Problems
+        </span>
+        <span class="px-3.5 py-1.5 rounded-xl border" style="background: var(--bg-surface); border-color: var(--border-subtle);">
+          Interactive Titration &amp; pH Tools
+        </span>
+      </div>
+
+      <!-- Magnetic Animated Start Button -->
+      <div class="start-btn-wrapper">
+        <button id="btnStart" onclick="startWorksheet()"
+          class="group relative inline-flex items-center gap-3 px-10 py-4 rounded-full text-lg sm:text-xl font-extrabold tracking-wide shadow-2xl hover:scale-105 active:scale-95 transition-all duration-300 cursor-pointer"
+          style="background: var(--primary); color: #ffffff; border: 2px solid var(--accent);">
+          <span>Start</span>
+          <svg class="w-6 h-6 transition-transform duration-300 group-hover:translate-x-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="mt-6 text-xs font-medium opacity-80" style="color: var(--text-muted);">
+        Pro Tip: Press <kbd class="px-2 py-0.5 rounded border mono text-[11px]" style="border-color: var(--border-strong); background: var(--bg-surface);">Enter</kbd> to start, <kbd class="px-2 py-0.5 rounded border mono text-[11px]" style="border-color: var(--border-strong); background: var(--bg-surface);">1</kbd>–<kbd class="px-2 py-0.5 rounded border mono text-[11px]" style="border-color: var(--border-strong); background: var(--bg-surface);">4</kbd> to select A–D, and <kbd class="px-2 py-0.5 rounded border mono text-[11px]" style="border-color: var(--border-strong); background: var(--bg-surface);">Enter</kbd> for next question.
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       MAIN WORKSPACE (HIDDEN UNTIL START IS CLICKED)
+       ======================================================================== -->
+  <main id="workspaceScreen" class="hidden min-h-screen pt-20 pb-28 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto no-print">
+
+    <!-- Top Progress & Stats Bar -->
+    <div class="mb-6 p-4 sm:p-5 rounded-2xl border backdrop-blur-md flex flex-col lg:flex-row lg:items-center justify-between gap-4"
+      style="background: var(--bg-card); border-color: var(--border-subtle);">
+
+      <!-- Left: Title & Filter Tabs -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button onclick="returnToLanding()" class="px-3 py-1.5 rounded-xl border text-xs font-bold hover:opacity-80"
+          style="background: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-muted);"
+          title="Return to Front Page">
+          ← Home
+        </button>
+        <div class="flex flex-wrap gap-1.5" id="filterPills">
+          <button onclick="setFilter('all')" data-filter="all" class="filter-pill px-3 py-1.5 rounded-xl text-xs font-bold transition-all">All (67)</button>
+          <button onclick="setFilter('mcq')" data-filter="mcq" class="filter-pill px-3 py-1.5 rounded-xl text-xs font-bold transition-all">Part A: MCQ (1–37)</button>
+          <button onclick="setFilter('frq')" data-filter="frq" class="filter-pill px-3 py-1.5 rounded-xl text-xs font-bold transition-all">Part B: FRQ (38–67)</button>
+          <button onclick="setFilter('lesson1')" data-filter="lesson1" class="filter-pill px-3 py-1.5 rounded-xl text-xs font-bold transition-all">Lesson 1</button>
+          <button onclick="setFilter('lesson2')" data-filter="lesson2" class="filter-pill px-3 py-1.5 rounded-xl text-xs font-bold transition-all">Lesson 2</button>
+          <button onclick="setFilter('lesson3')" data-filter="lesson3" class="filter-pill px-3 py-1.5 rounded-xl text-xs font-bold transition-all">Lesson 3</button>
+          <button onclick="setFilter('review')" data-filter="review" class="filter-pill px-3 py-1.5 rounded-xl text-xs font-bold transition-all">Missed / Flagged</button>
+        </div>
+      </div>
+
+      <!-- Right: Streak, Score & Question Matrix Toggle -->
+      <div class="flex flex-wrap items-center gap-3">
+        <!-- Combo Streak Badge -->
+        <div id="streakBadge" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-bold"
+          style="background: var(--accent-soft); border-color: var(--border-strong); color: var(--accent);">
+          <span>🔥 Streak:</span>
+          <span id="streakCount" class="mono text-sm">0</span>
+        </div>
+
+        <!-- Score Pill -->
+        <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-bold"
+          style="background: var(--bg-surface); border-color: var(--border-subtle);">
+          <span style="color: var(--text-muted);">Mastered:</span>
+          <span id="scoreDisplay" class="mono" style="color: var(--success);">0 / 67</span>
+        </div>
+
+        <!-- Question Grid Matrix Button -->
+        <button onclick="toggleMatrix()"
+          class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border text-xs font-bold hover:scale-105 transition-transform"
+          style="background: var(--primary); border-color: var(--accent); color: #fff;">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+          </svg>
+          <span>All Questions</span>
+        </button>
+
+        <!-- Summary Report Button -->
+        <button onclick="openSummaryModal()"
+          class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border text-xs font-bold hover:scale-105 transition-transform"
+          style="background: var(--bg-surface); border-color: var(--border-strong); color: var(--accent);">
+          <span>📊 Report</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Animated Progress Bar -->
+    <div class="w-full h-2 rounded-full overflow-hidden mb-6" style="background: var(--bg-elevated);">
+      <div id="progressBarFill" class="h-full transition-all duration-500 ease-out rounded-full"
+        style="width: 1.5%; background: linear-gradient(90deg, var(--primary), var(--accent));"></div>
+    </div>
+
+    <!-- Collapsible Question Navigator Matrix -->
+    <div id="questionMatrixPanel" class="hidden mb-6 p-5 rounded-2xl border backdrop-blur-md transition-all"
+      style="background: var(--bg-card); border-color: var(--border-strong);">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="text-sm font-bold uppercase tracking-wider" style="color: var(--accent);">
+          Question Navigator Matrix (Click any number to jump)
+        </h3>
+        <div class="flex items-center gap-3 text-xs" style="color: var(--text-muted);">
+          <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full inline-block" style="background: var(--success);"></span> Correct / Mastered</span>
+          <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full inline-block" style="background: var(--danger);"></span> Needs Review</span>
+          <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full inline-block bg-amber-400"></span> Flagged</span>
+        </div>
+      </div>
+      <div id="matrixGrid" class="grid grid-cols-8 sm:grid-cols-12 md:grid-cols-17 gap-1.5"></div>
+    </div>
+
+    <!-- Active Question Card Container -->
+    <div id="questionCardWrapper" class="relative">
+      <div id="questionCard" class="p-6 sm:p-10 rounded-3xl border backdrop-blur-xl"
+        style="background: var(--bg-card); border-color: var(--border-subtle); box-shadow: var(--shadow-glow);">
+        <!-- Dynamic Question Content Injected Here -->
+      </div>
+    </div>
+
+    <!-- Bottom Keyboard & Navigation Bar -->
+    <div class="fixed bottom-0 left-0 right-0 z-40 border-t backdrop-blur-xl px-4 py-3 no-print"
+      style="background: var(--bg-card); border-color: var(--border-subtle);">
+      <div class="max-w-6xl mx-auto flex items-center justify-between gap-3">
+        <button id="btnPrev" onclick="navigateQuestion(-1)"
+          class="flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl border text-sm font-bold hover:scale-105 active:scale-95 transition-all"
+          style="background: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-main);">
+          <span>← Previous</span>
+        </button>
+
+        <!-- Keyboard Shortcut Legend -->
+        <div class="hidden md:flex items-center gap-4 text-xs" style="color: var(--text-muted);">
+          <span id="mcqKeyHint" class="flex items-center gap-1.5">
+            <kbd class="px-2 py-0.5 rounded border mono" style="border-color: var(--border-strong); background: var(--bg-surface);">1</kbd>
+            <kbd class="px-2 py-0.5 rounded border mono" style="border-color: var(--border-strong); background: var(--bg-surface);">2</kbd>
+            <kbd class="px-2 py-0.5 rounded border mono" style="border-color: var(--border-strong); background: var(--bg-surface);">3</kbd>
+            <kbd class="px-2 py-0.5 rounded border mono" style="border-color: var(--border-strong); background: var(--bg-surface);">4</kbd>
+            <span>Select A / B / C / D</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <kbd class="px-2 py-0.5 rounded border mono" style="border-color: var(--border-strong); background: var(--bg-surface);">Enter</kbd>
+            <span>Next Question</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <kbd class="px-2 py-0.5 rounded border mono" style="border-color: var(--border-strong); background: var(--bg-surface);">B</kbd>
+            <span>Flag Question</span>
+          </span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button id="btnFlag" onclick="toggleFlagCurrent()"
+            class="px-3.5 py-2.5 rounded-xl border text-sm font-bold hover:scale-105 active:scale-95 transition-all"
+            style="background: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-main);"
+            title="Flag for review (Press B)">
+            🚩 <span class="hidden sm:inline">Flag</span>
+          </button>
+
+          <button id="btnNext" onclick="navigateQuestion(1)"
+            class="flex items-center gap-2 px-5 sm:px-7 py-2.5 rounded-xl text-sm font-extrabold shadow-lg hover:scale-105 active:scale-95 transition-all"
+            style="background: var(--primary); color: #ffffff; border: 1.5px solid var(--accent);">
+            <span id="btnNextText">Next Question</span>
+            <span>→</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========================================================================
+       SETTINGS MODAL (TOP-RIGHT GEAR BUTTON)
+       ======================================================================== -->
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm no-print">
+    <div class="relative w-full max-w-lg rounded-3xl border p-6 sm:p-8 shadow-2xl animate-workspace-in"
+      style="background: var(--bg-surface); border-color: var(--border-strong); color: var(--text-main);">
+      <div class="flex items-center justify-between mb-6">
+        <div>
+          <h2 class="text-xl font-extrabold">Workspace Settings</h2>
+          <p class="text-xs mt-0.5" style="color: var(--text-muted);">Customize theme colors, feedback mode, and keyboard experience</p>
+        </div>
+        <button onclick="toggleDrawer('settingsModal')" class="w-9 h-9 rounded-full border flex items-center justify-center font-bold hover:opacity-75"
+          style="border-color: var(--border-subtle); background: var(--bg-elevated);">✕</button>
+      </div>
+
+      <!-- Theme Switcher -->
+      <div class="mb-6">
+        <label class="block text-xs font-bold uppercase tracking-wider mb-3" style="color: var(--accent);">
+          Color Theme (Default: Burgundy)
+        </label>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+          <button onclick="setTheme('burgundy')" data-theme-btn="burgundy"
+            class="theme-btn flex items-center gap-2.5 p-3 rounded-xl border text-left text-xs font-bold transition-all">
+            <span class="w-5 h-5 rounded-full shrink-0 border border-amber-300" style="background: #7a142d;"></span>
+            <span>Burgundy</span>
+          </button>
+          <button onclick="setTheme('white')" data-theme-btn="white"
+            class="theme-btn flex items-center gap-2.5 p-3 rounded-xl border text-left text-xs font-bold transition-all">
+            <span class="w-5 h-5 rounded-full shrink-0 border border-slate-400" style="background: #ffffff;"></span>
+            <span>Pure White</span>
+          </button>
+          <button onclick="setTheme('black')" data-theme-btn="black"
+            class="theme-btn flex items-center gap-2.5 p-3 rounded-xl border text-left text-xs font-bold transition-all">
+            <span class="w-5 h-5 rounded-full shrink-0 border border-sky-400" style="background: #050507;"></span>
+            <span>Obsidian Black</span>
+          </button>
+          <button onclick="setTheme('blue')" data-theme-btn="blue"
+            class="theme-btn flex items-center gap-2.5 p-3 rounded-xl border text-left text-xs font-bold transition-all">
+            <span class="w-5 h-5 rounded-full shrink-0 border border-blue-300" style="background: #1d4ed8;"></span>
+            <span>Sapphire Blue</span>
+          </button>
+          <button onclick="setTheme('green')" data-theme-btn="green"
+            class="theme-btn flex items-center gap-2.5 p-3 rounded-xl border text-left text-xs font-bold transition-all">
+            <span class="w-5 h-5 rounded-full shrink-0 border border-emerald-300" style="background: #059669;"></span>
+            <span>Emerald Green</span>
+          </button>
+          <button onclick="setTheme('purple')" data-theme-btn="purple"
+            class="theme-btn flex items-center gap-2.5 p-3 rounded-xl border text-left text-xs font-bold transition-all">
+            <span class="w-5 h-5 rounded-full shrink-0 border border-purple-300" style="background: #7c3aed;"></span>
+            <span>Royal Amethyst</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Interactive Preferences -->
+      <div class="space-y-3.5 mb-6">
+        <div class="flex items-center justify-between p-3.5 rounded-2xl border" style="background: var(--bg-elevated); border-color: var(--border-subtle);">
+          <div>
+            <div class="text-sm font-bold">Instant Answer Feedback</div>
+            <div class="text-xs" style="color: var(--text-muted);">Reveal explanation immediately upon choosing A–D (turn off for Exam Simulation)</div>
+          </div>
+          <input type="checkbox" id="toggleInstantFeedback" checked onchange="updatePreferences()" class="w-5 h-5 accent-amber-500 cursor-pointer" />
+        </div>
+
+        <div class="flex items-center justify-between p-3.5 rounded-2xl border" style="background: var(--bg-elevated); border-color: var(--border-subtle);">
+          <div>
+            <div class="text-sm font-bold">Tactile Web Audio Sound Effects</div>
+            <div class="text-xs" style="color: var(--text-muted);">Synthesized chimes for correct answers &amp; keyboard presses</div>
+          </div>
+          <input type="checkbox" id="toggleSound" checked onchange="updatePreferences()" class="w-5 h-5 accent-amber-500 cursor-pointer" />
+        </div>
+
+        <div class="flex items-center justify-between p-3.5 rounded-2xl border" style="background: var(--bg-elevated); border-color: var(--border-subtle);">
+          <div>
+            <div class="text-sm font-bold">Large Academic Typography</div>
+            <div class="text-xs" style="color: var(--text-muted);">Increases formula and question readability</div>
+          </div>
+          <input type="checkbox" id="toggleFontSize" onchange="updatePreferences()" class="w-5 h-5 accent-amber-500 cursor-pointer" />
+        </div>
+
+        <div class="flex items-center justify-between p-3.5 rounded-2xl border" style="background: var(--bg-elevated); border-color: var(--border-subtle);">
+          <div>
+            <div class="text-sm font-bold">Transition Speed</div>
+            <div class="text-xs" style="color: var(--text-muted);">Slide animation pacing between questions</div>
+          </div>
+          <select id="selectAnimSpeed" onchange="updatePreferences()" class="px-3 py-1.5 rounded-xl border text-xs font-bold"
+            style="background: var(--bg-surface); border-color: var(--border-strong); color: var(--text-main);">
+            <option value="0.2s">Snappy (0.2s)</option>
+            <option value="0.36s" selected>Smooth (0.36s)</option>
+            <option value="0.55s">Cinematic (0.55s)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between pt-3 border-t" style="border-color: var(--border-subtle);">
+        <button onclick="resetAllProgress()" class="px-4 py-2 rounded-xl text-xs font-bold border hover:opacity-80"
+          style="border-color: var(--danger); color: var(--danger);">
+          Reset All Progress
+        </button>
+        <button onclick="toggleDrawer('settingsModal')" class="px-6 py-2.5 rounded-xl text-xs font-extrabold"
+          style="background: var(--primary); color: #fff;">
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       CREATIVE FEATURE 1: FORMULA CHEATSHEET & SCIENTIFIC pH CALCULATOR DRAWER
+       ======================================================================== -->
+  <div id="formulaDrawer" class="hidden fixed inset-0 z-50 flex justify-end bg-black/60 backdrop-blur-sm no-print">
+    <div class="w-full max-w-md h-full overflow-y-auto p-6 border-l shadow-2xl animate-workspace-in"
+      style="background: var(--bg-surface); border-color: var(--border-strong); color: var(--text-main);">
+      <div class="flex items-center justify-between mb-5">
+        <h2 class="text-lg font-extrabold" style="color: var(--accent);">Chapter 18 Formula Dock &amp; pH Calc</h2>
+        <button onclick="toggleDrawer('formulaDrawer')" class="w-8 h-8 rounded-full border flex items-center justify-center font-bold"
+          style="border-color: var(--border-subtle);">✕</button>
+      </div>
+
+      <!-- Built-in Scientific Logarithm / pH Calculator -->
+      <div class="p-4 rounded-2xl border mb-6" style="background: var(--bg-elevated); border-color: var(--border-strong);">
+        <div class="text-xs font-bold uppercase tracking-wider mb-2" style="color: var(--accent);">
+          Quick Chemistry Calculator (−log x &amp; 10<sup>−x</sup>)
+        </div>
+        <div class="flex gap-2 mb-2">
+          <input id="calcInput" type="text" placeholder="e.g. 2.0e-3 or 4.74"
+            oninput="runChemCalc()"
+            class="w-full px-3 py-2 rounded-xl border mono text-sm focus:outline-none"
+            style="background: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-main);" />
+        </div>
+        <div id="calcOutput" class="grid grid-cols-2 gap-2 text-xs mono mt-2">
+          <div class="p-2 rounded-lg border" style="background: var(--bg-surface); border-color: var(--border-subtle);">
+            <span class="opacity-70">−log(x) / pH / pK:</span>
+            <div id="calcNegLog" class="font-bold text-sm mt-0.5" style="color: var(--accent);">—</div>
+          </div>
+          <div class="p-2 rounded-lg border" style="background: var(--bg-surface); border-color: var(--border-subtle);">
+            <span class="opacity-70">10<sup>−x</sup> / [H<sub>3</sub>O<sup>+</sup>]:</span>
+            <div id="calcAntilog" class="font-bold text-sm mt-0.5" style="color: var(--success);">—</div>
+          </div>
+          <div class="p-2 rounded-lg border col-span-2" style="background: var(--bg-surface); border-color: var(--border-subtle);">
+            <span class="opacity-70">Conjugate K (1.0×10<sup>−14</sup> ÷ x):</span>
+            <div id="calcConjK" class="font-bold text-sm mt-0.5">—</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Essential Chapter 18 Equations -->
+      <div class="space-y-3 text-xs sm:text-sm">
+        <div class="p-3.5 rounded-xl border" style="background: var(--bg-card); border-color: var(--border-subtle);">
+          <div class="font-bold mb-1" style="color: var(--accent);">1. Ionization Constants &amp; Conjugates</div>
+          <div class="mono text-xs space-y-1">
+            <div>K<sub>a</sub> = [H<sub>3</sub>O<sup>+</sup>][A<sup>−</sup>] / [HA]</div>
+            <div>K<sub>b</sub> = [BH<sup>+</sup>][OH<sup>−</sup>] / [B]</div>
+            <div>K<sub>w</sub> = K<sub>a</sub> × K<sub>b</sub> = 1.0 × 10<sup>−14</sup> (at 25°C)</div>
+            <div>pK<sub>a</sub> + pK<sub>b</sub> = 14.00</div>
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-xl border" style="background: var(--bg-card); border-color: var(--border-subtle);">
+          <div class="font-bold mb-1" style="color: var(--accent);">2. pH, pOH, pK<sub>a</sub> &amp; % Ionization</div>
+          <div class="mono text-xs space-y-1">
+            <div>pH = −log[H<sub>3</sub>O<sup>+</sup>] &nbsp;|&nbsp; pOH = −log[OH<sup>−</sup>]</div>
+            <div>pH + pOH = 14.00</div>
+            <div>pK<sub>a</sub> = −log(K<sub>a</sub>) &nbsp;|&nbsp; K<sub>a</sub> = 10<sup>−pKa</sup></div>
+            <div>% Ionization = ([H<sub>3</sub>O<sup>+</sup>]<sub>eq</sub> / [HA]<sub>0</sub>) × 100</div>
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-xl border" style="background: var(--bg-card); border-color: var(--border-subtle);">
+          <div class="font-bold mb-1" style="color: var(--accent);">3. Titrations &amp; Indicators</div>
+          <div class="mono text-xs space-y-1">
+            <div>n = M × V (in Liters)</div>
+            <div>Strong Acid + Strong Base → Eq. pH = 7.00</div>
+            <div>Weak Acid + Strong Base → Eq. pH &gt; 7 (Phenolphthalein: colorless → pink)</div>
+            <div>Strong Acid + Weak Base → Eq. pH &lt; 7 (Methyl Orange)</div>
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-xl border" style="background: var(--bg-card); border-color: var(--border-subtle);">
+          <div class="font-bold mb-1" style="color: var(--accent);">4. Henderson-Hasselbalch Buffer Equations</div>
+          <div class="mono text-xs space-y-1">
+            <div>pH = pK<sub>a</sub> + log([A<sup>−</sup>] / [HA])</div>
+            <div>pOH = pK<sub>b</sub> + log([BH<sup>+</sup>] / [B])</div>
+            <div>Effective Buffer Range: pH = pK<sub>a</sub> ± 1</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       CREATIVE FEATURE 2: INTERACTIVE LIVE TITRATION & BUFFER LAB SIMULATOR
+       ======================================================================== -->
+  <div id="labModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm no-print">
+    <div class="relative w-full max-w-3xl rounded-3xl border p-6 sm:p-8 shadow-2xl animate-workspace-in max-h-[92vh] overflow-y-auto"
+      style="background: var(--bg-surface); border-color: var(--border-strong); color: var(--text-main);">
+      <div class="flex items-center justify-between mb-4">
+        <div>
+          <h2 class="text-xl font-extrabold" style="color: var(--accent);">Virtual Titration &amp; Buffer Curve Lab</h2>
+          <p class="text-xs" style="color: var(--text-muted);">Explore equivalence points, buffer zones (pH = pK<sub>a</sub> ± 1), and phenolphthalein color transitions</p>
+        </div>
+        <button onclick="toggleDrawer('labModal')" class="w-9 h-9 rounded-full border flex items-center justify-center font-bold"
+          style="border-color: var(--border-subtle);">✕</button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 items-center">
+        <!-- Controls & Live Readouts -->
+        <div class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold uppercase mb-1.5" style="color: var(--accent);">Titration System</label>
+            <select id="labMode" onchange="updateTitrationLab()" class="w-full px-3 py-2 rounded-xl border text-xs font-bold"
+              style="background: var(--bg-elevated); border-color: var(--border-strong); color: var(--text-main);">
+              <option value="strong">Strong Acid (HCl) + Strong Base (NaOH)</option>
+              <option value="weak">Weak Acid (CH3COOH, pKa=4.74) + NaOH</option>
+            </select>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-xs font-bold mb-1">
+              <span>0.10 M NaOH Added:</span>
+              <span id="labVolDisplay" class="mono" style="color: var(--accent);">0.0 mL</span>
+            </div>
+            <input id="labVolSlider" type="range" min="0" max="50" step="0.5" value="0" oninput="updateTitrationLab()"
+              class="w-full accent-amber-500 cursor-pointer" />
+            <div class="flex justify-between text-[10px] opacity-70 mono">
+              <span>0 mL</span>
+              <span>25 mL (Eq. Pt)</span>
+              <span>50 mL</span>
+            </div>
+          </div>
+
+          <!-- Flask Indicator Visual -->
+          <div class="p-4 rounded-2xl border text-center" style="background: var(--bg-elevated); border-color: var(--border-subtle);">
+            <div class="text-xs font-bold mb-2">Conical Flask (Phenolphthalein)</div>
+            <div id="flaskVisual" class="w-20 h-20 mx-auto rounded-full border-2 flex items-center justify-center font-mono font-extrabold text-sm shadow-inner transition-colors duration-300"
+              style="border-color: var(--border-strong); background: rgba(255,255,255,0.08);">
+              pH 1.00
+            </div>
+            <div id="labStageLabel" class="text-xs font-semibold mt-2" style="color: var(--accent);">
+              Before Equivalence Point (Acidic)
+            </div>
+          </div>
+        </div>
+
+        <!-- SVG Titration Curve Plot -->
+        <div class="md:col-span-2 p-4 rounded-2xl border" style="background: var(--bg-card); border-color: var(--border-subtle);">
+          <svg id="titrationSvg" viewBox="0 0 420 260" class="w-full h-auto">
+            <!-- Axes -->
+            <line x1="45" y1="225" x2="400" y2="225" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
+            <line x1="45" y1="20" x2="45" y2="225" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
+            <!-- pH 7 Reference -->
+            <line x1="45" y1="122.5" x2="400" y2="122.5" stroke="currentColor" stroke-opacity="0.15" stroke-dasharray="4 4" />
+            <text x="15" y="126" fill="currentColor" font-size="10" opacity="0.6">pH 7</text>
+            <text x="12" y="26" fill="currentColor" font-size="10" opacity="0.6">pH 14</text>
+            <text x="18" y="226" fill="currentColor" font-size="10" opacity="0.6">pH 0</text>
+            <text x="200" y="248" fill="currentColor" font-size="10" opacity="0.7" text-anchor="middle">Volume of 0.10 M NaOH Added (mL)</text>
+            <!-- Curve Path -->
+            <path id="titrationCurvePath" d="" fill="none" stroke="#d4af37" stroke-width="3" stroke-linecap="round" />
+            <!-- Active Point Marker -->
+            <circle id="titrationMarker" cx="45" cy="210" r="6" fill="#22c55e" stroke="#ffffff" stroke-width="2" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       CREATIVE FEATURE 5: EXAM SUMMARY REPORT & PRINTABLE STUDY SHEET MODAL
+       ======================================================================== -->
+  <div id="summaryModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm no-print">
+    <div class="relative w-full max-w-2xl rounded-3xl border p-6 sm:p-8 shadow-2xl animate-workspace-in max-h-[90vh] overflow-y-auto"
+      style="background: var(--bg-surface); border-color: var(--border-strong); color: var(--text-main);">
+      <div class="flex items-center justify-between mb-5">
+        <div>
+          <h2 class="text-2xl font-black" style="color: var(--accent);">Mastery Analytics &amp; Revision Report</h2>
+          <p class="text-xs" style="color: var(--text-muted);">Grade 11 Advance Chemistry — Chapter 18 Performance Breakdown</p>
+        </div>
+        <button onclick="toggleDrawer('summaryModal')" class="w-9 h-9 rounded-full border flex items-center justify-center font-bold"
+          style="border-color: var(--border-subtle);">✕</button>
+      </div>
+
+      <div id="summaryBody" class="space-y-4">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="mt-6 pt-4 border-t flex flex-wrap justify-between gap-3" style="border-color: var(--border-subtle);">
+        <button onclick="practiceMissedFromSummary()" class="px-4 py-2.5 rounded-xl text-xs font-bold border hover:scale-105 transition-transform"
+          style="border-color: var(--accent); color: var(--accent);">
+          🎯 Practice Missed / Flagged Questions
+        </button>
+        <button onclick="window.print()" class="px-5 py-2.5 rounded-xl text-xs font-extrabold shadow-lg hover:scale-105 transition-transform"
+          style="background: var(--primary); color: #ffffff;">
+          🖨️ Print / Save Full Answer Sheet
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden Printable Full Study Guide Container -->
+  <div id="printReportArea" class="hidden p-8 max-w-4xl mx-auto"></div>
+
+  <!-- ========================================================================
+       JAVASCRIPT: COMPLETE 67-QUESTION BANK, ENGINE, KEYBOARD & AUDIO
+       ======================================================================== -->
+  <script>
+    /* ========================================================================
+       1. COMPLETE QUESTION BANK (ALL 67 QUESTIONS - EXACT MATCH TO PDF)
+       ======================================================================== */
+    const QUESTIONS = [
+      // ==================== PART A: MULTIPLE CHOICE (1-37) ====================
+      // Lesson 1: Strengths of Acids and Bases (Q1-Q12)
+      {
+        id: 1, part: 'A', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'mcq',
+        q: 'The dissociation constants of two acids, HA<sub>1</sub> and HA<sub>2</sub>, are 4.0 × 10<sup>−4</sup> and 2.0 × 10<sup>−5</sup>. What is the relative strength of HA<sub>1</sub> : HA<sub>2</sub>?',
+        options: ['1 : 20', '20 : 1', '2 : 1', '1 : 2'],
+        answer: 1,
+        explanation: 'Ratio = (4.0 × 10<sup>−4</sup>) ÷ (2.0 × 10<sup>−5</sup>) = 20. Therefore, HA<sub>1</sub> is 20 times stronger than HA<sub>2</sub> (20 : 1).'
+      },
+      {
+        id: 2, part: 'A', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'mcq',
+        q: 'The dissociation constants of two acids, HX and HY, are 6.0 × 10<sup>−5</sup> and 1.5 × 10<sup>−5</sup>. What is the relative strength of HX : HY?',
+        options: ['1 : 4', '4 : 1', '9 : 1', '1 : 9'],
+        answer: 1,
+        explanation: 'Ratio = (6.0 × 10<sup>−5</sup>) ÷ (1.5 × 10<sup>−5</sup>) = 4, giving a relative strength of 4 : 1.'
+      },
+      {
+        id: 3, part: 'A', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'mcq',
+        q: 'Which statement correctly describes a weak acid?',
+        options: [
+          'It ionizes completely in water.',
+          'It ionizes partially and establishes an equilibrium.',
+          'It always has a pH of 7.',
+          'It has very high electrical conductivity.'
+        ],
+        answer: 1,
+        explanation: 'Weak acids only partially ionize in aqueous solution, so both ionized and non-ionized molecules exist in dynamic equilibrium.'
+      },
+      {
+        id: 4, part: 'A', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'mcq',
+        q: 'Which substance is a strong base?',
+        options: ['NH<sub>3</sub>', 'CH<sub>3</sub>NH<sub>2</sub>', 'KOH', 'HCN'],
+        answer: 2,
+        explanation: 'KOH (potassium hydroxide) is a Group 1 metal hydroxide that dissociates completely in water into K<sup>+</sup> and OH<sup>−</sup>.'
+      },
+      {
+        id: 5, part: 'A', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'mcq',
+        q: 'What is the K<sub>a</sub> expression for hydrofluoric acid?<br><span class="mono text-sm opacity-90">HF(aq) + H<sub>2</sub>O(l) ⇌ H<sub>3</sub>O<sup>+</sup>(aq) + F<sup>−</sup>(aq)</span>',
+        options: [
+          'K<sub>a</sub> = [HF] / [H<sub>3</sub>O<sup>+</sup>][F<sup>−</sup>]',
+          'K<sub>a</sub> = [H<sub>3</sub>O<sup>+</sup>][F<sup>−</sup>] / [HF]',
+          'K<sub>a</sub> = [H<sub>3</sub>O<sup>+</sup>][F<sup>−</sup>] / [HF][H<sub>2</sub>O]',
+          'K<sub>a</sub> = [H<sub>3</sub>O<sup>+</sup>] + [F<sup>−</sup>]'
+        ],
+        answer: 1,
+        explanation: 'K<sub>a</sub> equals products over reactants; pure liquid H<sub>2</sub>O has constant concentration and is omitted from the expression.'
+      },
+      {
+        id: 6, part: 'A', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'mcq',
+        q: 'What is the K<sub>b</sub> expression for methylamine?<br><span class="mono text-sm opacity-90">CH<sub>3</sub>NH<sub>2</sub>(aq) + H<sub>2</sub>O(l) ⇌ CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>(aq) + OH<sup>−</sup>(aq)</span>',
+        options: [
+          'K<sub>b</sub> = [CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>][OH<sup>−</sup>] / [CH<sub>3</sub>NH<sub>2</sub>]',
+          'K<sub>b</sub> = [CH<sub>3</sub>NH<sub>2</sub>] / [CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>][OH<sup>−</sup>]',
+          'K<sub>b</sub> = [CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>][H<sub>3</sub>O<sup>+</sup>] / [CH<sub>3</sub>NH<sub>2</sub>]',
+          'K<sub>b</sub> = [OH<sup>−</sup>] / [CH<sub>3</sub>NH<sub>2</sub>]'
+        ],
+        answer: 0,
+        explanation: 'K<sub>b</sub> = [BH<sup>+</sup>][OH<sup>−</sup>] / [B] = [CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>][OH<sup>−</sup>] / [CH<sub>3</sub>NH<sub>2</sub>].'
+      },
+      {
+        id: 7, part: 'A', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'mcq',
+        q: 'A 0.20 M weak acid solution has [H<sub>3</sub>O<sup>+</sup>] = 4.0 × 10<sup>−3</sup> M at equilibrium. What is the percent ionization?',
+        options: ['0.80%', '2.0%', '4.0%', '20%'],
+        answer: 1,
+        explanation: '% ionization = ([H<sub>3</sub>O<sup>+</sup>] ÷ [HA]<sub>0</sub>) × 100 = (4.0 × 10<sup>−3</sup> ÷ 0.20) × 100 = 2.0%.'
+      },
+      {
+        id: 8, part: 'A', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'mcq',
+        q: 'A weak acid has K<sub>a</sub> = 1.0 × 10<sup>−5</sup>. What is K<sub>b</sub> for its conjugate base at 25°C?',
+        options: ['1.0 × 10<sup>−5</sup>', '1.0 × 10<sup>−9</sup>', '1.0 × 10<sup>−19</sup>', '1.0 × 10<sup>9</sup>'],
+        answer: 1,
+        explanation: 'K<sub>b</sub> = K<sub>w</sub> ÷ K<sub>a</sub> = (1.0 × 10<sup>−14</sup>) ÷ (1.0 × 10<sup>−5</sup>) = 1.0 × 10<sup>−9</sup>.'
+      },
+      {
+        id: 9, part: 'A', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'mcq',
+        q: 'A strong acid has a conjugate base that is:',
+        options: ['a very strong base', 'a very weak base', 'a strong acid', 'always amphoteric'],
+        answer: 1,
+        explanation: 'Acid strength and conjugate base strength are inversely related (K<sub>a</sub> × K<sub>b</sub> = K<sub>w</sub>).'
+      },
+      {
+        id: 10, part: 'A', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'mcq',
+        q: 'Which acid is the weakest?',
+        options: [
+          'HF (K<sub>a</sub> = 6.8 × 10<sup>−4</sup>)',
+          'HNO<sub>2</sub> (K<sub>a</sub> = 4.5 × 10<sup>−4</sup>)',
+          'CH<sub>3</sub>COOH (K<sub>a</sub> = 1.8 × 10<sup>−5</sup>)',
+          'HCN (K<sub>a</sub> = 6.2 × 10<sup>−10</sup>)'
+        ],
+        answer: 3,
+        explanation: 'The smallest K<sub>a</sub> value (6.2 × 10<sup>−10</sup>) indicates the least ionization, making HCN the weakest acid.'
+      },
+      {
+        id: 11, part: 'A', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'mcq',
+        q: 'A weak acid has K<sub>a</sub> = 1.0 × 10<sup>−4</sup>. What is its pK<sub>a</sub>?',
+        options: ['−4.00', '4.00', '10.00', '1.0 × 10<sup>4</sup>'],
+        answer: 1,
+        explanation: 'pK<sub>a</sub> = −log K<sub>a</sub> = −log(1.0 × 10<sup>−4</sup>) = 4.00.'
+      },
+      {
+        id: 12, part: 'A', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'mcq',
+        q: 'Which statement about K<sub>a</sub> and pK<sub>a</sub> is correct?',
+        options: [
+          'A larger K<sub>a</sub> gives a larger pK<sub>a</sub>.',
+          'A larger K<sub>a</sub> gives a smaller pK<sub>a</sub> and a stronger acid.',
+          'pK<sub>a</sub> does not depend on K<sub>a</sub>.',
+          'A smaller pK<sub>a</sub> means a weaker acid.'
+        ],
+        answer: 1,
+        explanation: 'Because pK<sub>a</sub> = −log K<sub>a</sub>, a larger K<sub>a</sub> yields a smaller pK<sub>a</sub> and corresponds to a stronger acid.'
+      },
+
+      // Lesson 2: Neutralization Reactions and Titrations (Q13-Q25)
+      {
+        id: 13, part: 'A', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'mcq',
+        q: 'A student adds potassium hydroxide to nitric acid. Which salt is formed?',
+        options: ['Potassium chloride', 'Potassium nitrate', 'Sodium nitrate', 'Potassium sulfate'],
+        answer: 1,
+        explanation: 'KOH + HNO<sub>3</sub> → KNO<sub>3</sub> (potassium nitrate) + H<sub>2</sub>O.'
+      },
+      {
+        id: 14, part: 'A', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'mcq',
+        q: 'Sodium hydroxide neutralizes sulfuric acid in industrial wastewater. Which salt is formed?',
+        options: ['Sodium chloride', 'Sodium sulfate', 'Calcium sulfate', 'Sodium nitrate'],
+        answer: 1,
+        explanation: 'H<sub>2</sub>SO<sub>4</sub> + 2NaOH → Na<sub>2</sub>SO<sub>4</sub> (sodium sulfate) + 2H<sub>2</sub>O.'
+      },
+      {
+        id: 15, part: 'A', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'mcq',
+        q: 'Magnesium carbonate reacts with hydrochloric acid. Which gas is released?',
+        options: ['Hydrogen', 'Carbon dioxide', 'Oxygen', 'Chlorine'],
+        answer: 1,
+        explanation: 'MgCO<sub>3</sub> + 2HCl → MgCl<sub>2</sub> + H<sub>2</sub>O + CO<sub>2</sub>(g).'
+      },
+      {
+        id: 16, part: 'A', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'mcq',
+        q: 'A technician adds a suitable alkaline substance to acidic water. What happens to the pH?',
+        options: [
+          'The pH decreases.',
+          'The pH always becomes 14.',
+          'The pH increases toward neutral.',
+          'The water becomes more acidic.'
+        ],
+        answer: 2,
+        explanation: 'The alkaline base neutralizes excess H<sub>3</sub>O<sup>+</sup> ions, causing the pH to rise toward 7 (neutral).'
+      },
+      {
+        id: 17, part: 'A', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'mcq',
+        q: 'Which equation is balanced correctly?',
+        options: [
+          'Ca(OH)<sub>2</sub> + HNO<sub>3</sub> → Ca(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>O',
+          'Ca(OH)<sub>2</sub> + 2HNO<sub>3</sub> → Ca(NO<sub>3</sub>)<sub>2</sub> + 2H<sub>2</sub>O',
+          'Ca(OH)<sub>2</sub> + 2HNO<sub>3</sub> → CaNO<sub>3</sub> + 2H<sub>2</sub>O',
+          'Ca(OH)<sub>2</sub> + HNO<sub>3</sub> → CaNO<sub>3</sub> + H<sub>2</sub>O'
+        ],
+        answer: 1,
+        explanation: 'Ca: 1=1; N: 2=2; H: 4=4; O: 8=8. Correct formula for calcium nitrate is Ca(NO<sub>3</sub>)<sub>2</sub>.'
+      },
+      {
+        id: 18, part: 'A', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'mcq',
+        q: 'Which equation is balanced correctly?',
+        options: [
+          'KOH + H<sub>2</sub>SO<sub>4</sub> → K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O',
+          '2KOH + H<sub>2</sub>SO<sub>4</sub> → K<sub>2</sub>SO<sub>4</sub> + 2H<sub>2</sub>O',
+          'KOH + H<sub>2</sub>SO<sub>4</sub> → KSO<sub>4</sub> + H<sub>2</sub>O',
+          '2KOH + H<sub>2</sub>SO<sub>4</sub> → K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O'
+        ],
+        answer: 1,
+        explanation: 'K: 2=2; S: 1=1; H: 4=4; O: 6=6.'
+      },
+      {
+        id: 19, part: 'A', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'mcq',
+        q: 'Magnesium hydroxide in an antacid reacts with stomach acid (HCl). Which products are formed?',
+        options: [
+          'Magnesium chloride and hydrogen gas',
+          'Magnesium chloride and water',
+          'Magnesium oxide and water',
+          'Magnesium carbonate and oxygen'
+        ],
+        answer: 1,
+        explanation: 'Mg(OH)<sub>2</sub> + 2HCl → MgCl<sub>2</sub> + 2H<sub>2</sub>O.'
+      },
+      {
+        id: 20, part: 'A', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'mcq',
+        q: 'If 20 mL of 0.10 M HNO<sub>3</sub> reacts with 20 mL of 0.10 M KOH, the resulting solution is:',
+        options: ['acidic', 'basic', 'neutral', 'amphoteric'],
+        answer: 2,
+        explanation: 'Equal moles (0.0020 mol) of a strong acid and strong base react completely in a 1 : 1 ratio, producing a neutral solution (pH = 7).'
+      },
+      {
+        id: 21, part: 'A', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'mcq',
+        q: 'If 10 mL of 0.10 M HCl is mixed with 20 mL of 0.10 M NaOH, the resulting solution is:',
+        options: ['acidic', 'basic', 'neutral', 'amphoteric'],
+        answer: 1,
+        explanation: 'Moles of NaOH (0.0020 mol) > moles of HCl (0.0010 mol), leaving excess OH<sup>−</sup> ions so the solution is basic.'
+      },
+      {
+        id: 22, part: 'A', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'mcq',
+        q: 'During a titration, the equivalence point is reached when:',
+        options: [
+          'the indicator first appears.',
+          'the moles of acid and base have reacted in the stoichiometric ratio.',
+          'the solution becomes strongly basic.',
+          'exactly 25 mL of titrant is added.'
+        ],
+        answer: 1,
+        explanation: 'At the equivalence point, acid and base have reacted completely in the exact molar ratio given by the balanced equation.'
+      },
+      {
+        id: 23, part: 'A', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'mcq',
+        q: 'The endpoint of a titration is:',
+        options: [
+          'the point where the indicator changes colour.',
+          'always at pH 7.',
+          'the start of the titration.',
+          'the point where the burette is empty.'
+        ],
+        answer: 0,
+        explanation: 'The endpoint is the experimentally observed color change of the added acid–base indicator.'
+      },
+      {
+        id: 24, part: 'A', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'mcq',
+        q: 'Which indicator is most suitable for titrating a weak acid with a strong base?',
+        options: ['Methyl orange', 'Phenolphthalein', 'Litmus only', 'No indicator is needed'],
+        answer: 1,
+        explanation: 'A weak acid–strong base titration has an equivalence point above pH 7 (typically pH 8–9), matching phenolphthalein’s color-change range (8.2–10.0).'
+      },
+      {
+        id: 25, part: 'A', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'mcq',
+        q: 'For a strong acid–strong base titration, the pH at the equivalence point is:',
+        options: ['less than 7', 'exactly 7', 'greater than 7', '14'],
+        answer: 1,
+        explanation: 'The salt formed (e.g., NaCl) does not hydrolyze, so pH = 7.00 at 25°C.'
+      },
+
+      // Lesson 3: Buffers and Henderson-Hasselbalch Equation (Q26-Q37)
+      {
+        id: 26, part: 'A', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'mcq',
+        q: 'Which pair can form an acidic buffer?',
+        options: ['HCl / NaCl', 'HCOOH / HCOONa', 'NaOH / NaCl', 'HNO<sub>3</sub> / NaNO<sub>3</sub>'],
+        answer: 1,
+        explanation: 'An acidic buffer requires a weak acid (HCOOH) and its conjugate base salt (HCOONa).'
+      },
+      {
+        id: 27, part: 'A', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'mcq',
+        q: 'Which pair can form a basic buffer?',
+        options: ['NH<sub>3</sub> / NH<sub>4</sub>Cl', 'KOH / KCl', 'HCl / NH<sub>4</sub>Cl', 'NaOH / NaNO<sub>3</sub>'],
+        answer: 0,
+        explanation: 'A basic buffer consists of a weak base (NH<sub>3</sub>) and its conjugate acid salt (NH<sub>4</sub>Cl).'
+      },
+      {
+        id: 28, part: 'A', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'mcq',
+        q: 'In <span class="mono">pH = pK<sub>a</sub> + log([A<sup>−</sup>]/[HA])</span>, what is the pH when [A<sup>−</sup>] = [HA]?',
+        options: ['pH = 0', 'pH = pK<sub>a</sub>', 'pH = 7', 'pH = 14'],
+        answer: 1,
+        explanation: 'When [A<sup>−</sup>] = [HA], [A<sup>−</sup>]/[HA] = 1 and log(1) = 0, so pH = pK<sub>a</sub>.'
+      },
+      {
+        id: 29, part: 'A', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'mcq',
+        q: 'A buffer has pK<sub>a</sub> = 4.74 and pH = 5.74. What is [A<sup>−</sup>]/[HA]?',
+        options: ['0.1', '1', '10', '100'],
+        answer: 2,
+        explanation: 'log([A<sup>−</sup>]/[HA]) = 5.74 − 4.74 = 1.00 → [A<sup>−</sup>]/[HA] = 10<sup>1</sup> = 10.'
+      },
+      {
+        id: 30, part: 'A', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'mcq',
+        q: 'A buffer has pK<sub>a</sub> = 4.20 and pH = 3.20. What is [A<sup>−</sup>]/[HA]?',
+        options: ['0.1', '1', '10', '100'],
+        answer: 0,
+        explanation: 'log([A<sup>−</sup>]/[HA]) = 3.20 − 4.20 = −1.00 → [A<sup>−</sup>]/[HA] = 10<sup>−1</sup> = 0.1.'
+      },
+      {
+        id: 31, part: 'A', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'mcq',
+        q: 'Human blood keeps its pH near 7.4 mainly using which buffer pair?',
+        options: ['HCl / Cl<sup>−</sup>', 'H<sub>2</sub>CO<sub>3</sub> / HCO<sub>3</sub><sup>−</sup>', 'NaOH / Na<sup>+</sup>', 'H<sub>2</sub>SO<sub>4</sub> / SO<sub>4</sub><sup>2−</sup>'],
+        answer: 1,
+        explanation: 'Human blood is primarily buffered by carbonic acid (H<sub>2</sub>CO<sub>3</sub>) and hydrogen carbonate (HCO<sub>3</sub><sup>−</sup>).'
+      },
+      {
+        id: 32, part: 'A', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'mcq',
+        q: 'A buffer works best within which pH range?',
+        options: ['pK<sub>a</sub> ± 1', 'pK<sub>a</sub> ± 5', '0 to 14', 'Exactly pH 7'],
+        answer: 0,
+        explanation: 'Effective buffer range occurs when [A<sup>−</sup>]/[HA] lies between 1:10 and 10:1, corresponding to pH = pK<sub>a</sub> ± 1.'
+      },
+      {
+        id: 33, part: 'A', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'mcq',
+        q: 'When a small amount of HCl is added to a CH<sub>3</sub>COOH / CH<sub>3</sub>COO<sup>−</sup> buffer, the added H<sub>3</sub>O<sup>+</sup> reacts with:',
+        options: ['CH<sub>3</sub>COOH', 'CH<sub>3</sub>COO<sup>−</sup>', 'Na<sup>+</sup>', 'H<sub>2</sub>O only'],
+        answer: 1,
+        explanation: 'The conjugate base consumes added acid: H<sub>3</sub>O<sup>+</sup> + CH<sub>3</sub>COO<sup>−</sup> → CH<sub>3</sub>COOH + H<sub>2</sub>O.'
+      },
+      {
+        id: 34, part: 'A', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'mcq',
+        q: 'When a small amount of NaOH is added to a CH<sub>3</sub>COOH / CH<sub>3</sub>COO<sup>−</sup> buffer, the added OH<sup>−</sup> reacts with:',
+        options: ['CH<sub>3</sub>COOH', 'CH<sub>3</sub>COO<sup>−</sup>', 'Na<sup>+</sup>', 'Cl<sup>−</sup>'],
+        answer: 0,
+        explanation: 'The weak acid neutralizes added base: OH<sup>−</sup> + CH<sub>3</sub>COOH → CH<sub>3</sub>COO<sup>−</sup> + H<sub>2</sub>O.'
+      },
+      {
+        id: 35, part: 'A', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'mcq',
+        q: 'A buffer contains 0.30 M CH<sub>3</sub>COO<sup>−</sup> and 0.030 M CH<sub>3</sub>COOH (pK<sub>a</sub> = 4.74). What is the pH?',
+        options: ['3.74', '4.74', '5.74', '6.74'],
+        answer: 2,
+        explanation: 'pH = 4.74 + log(0.30 ÷ 0.030) = 4.74 + log(10) = 4.74 + 1 = 5.74.'
+      },
+      {
+        id: 36, part: 'A', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'mcq',
+        q: 'Why does a mixture of HCl and NaCl NOT act as a buffer?',
+        options: [
+          'HCl is a weak acid.',
+          'HCl is a strong acid and Cl<sup>−</sup> is too weak a base to remove added H<sub>3</sub>O<sup>+</sup>.',
+          'NaCl is a strong base.',
+          'The mixture has a pH of 7.'
+        ],
+        answer: 1,
+        explanation: 'A buffer requires a weak acid/base conjugate pair; Cl<sup>−</sup> is a negligible base and cannot neutralize added H<sub>3</sub>O<sup>+</sup>.'
+      },
+      {
+        id: 37, part: 'A', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'mcq',
+        q: 'Buffer capacity is best described as:',
+        options: [
+          'the pH of the buffer',
+          'the amount of acid or base a buffer can absorb before its pH changes greatly',
+          'the volume of the buffer',
+          'the K<sub>a</sub> of the weak acid'
+        ],
+        answer: 1,
+        explanation: 'Buffer capacity is the quantity of H<sub>3</sub>O<sup>+</sup> or OH<sup>−</sup> a buffer can neutralize without a significant pH shift.'
+      },
+
+      // ==================== PART B: FREE RESPONSE (38-67) ====================
+      // Lesson 1: Strengths of Acids and Bases (Q38-Q47)
+      {
+        id: 38, part: 'B', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'frq',
+        title: 'Determining K<sub>a</sub> and pK<sub>a</sub>',
+        q: 'A student prepares a 0.150 M solution of a weak monoprotic acid, HA. At equilibrium, the hydronium ion concentration is 2.0 × 10<sup>−3</sup> M.<br><span class="mono text-sm">HA(aq) + H<sub>2</sub>O(l) ⇌ H<sub>3</sub>O<sup>+</sup>(aq) + A<sup>−</sup>(aq)</span>',
+        subparts: [
+          { label: 'a. Write the expression for K<sub>a</sub>.', ans: 'K<sub>a</sub> = [H<sub>3</sub>O<sup>+</sup>][A<sup>−</sup>] / [HA]' },
+          { label: 'b. Determine the equilibrium concentrations of HA and A<sup>−</sup>.', ans: '[A<sup>−</sup>] = [H<sub>3</sub>O<sup>+</sup>] = 2.0 × 10<sup>−3</sup> M; [HA] = 0.150 − 0.0020 = 0.148 M' },
+          { label: 'c. Calculate the value of K<sub>a</sub>.', ans: 'K<sub>a</sub> = (2.0 × 10<sup>−3</sup>)<sup>2</sup> ÷ 0.148 = 2.7 × 10<sup>−5</sup>' },
+          { label: 'd. Calculate pK<sub>a</sub> using pK<sub>a</sub> = −log K<sub>a</sub>.', ans: 'pK<sub>a</sub> = −log(2.7 × 10<sup>−5</sup>) = 4.57' },
+          { label: 'e. Explain what the value of K<sub>a</sub> indicates about the strength of HA.', ans: 'K<sub>a</sub> is much less than 1, so HA ionizes only partially. HA is a weak acid.' }
+        ]
+      },
+      {
+        id: 39, part: 'B', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'frq',
+        title: 'Determining K<sub>a</sub> and pK<sub>a</sub>',
+        q: 'A 0.0500 M solution of a weak monoprotic acid, HX, has an equilibrium hydronium ion concentration of 4.5 × 10<sup>−3</sup> M.<br><span class="mono text-sm">HX(aq) + H<sub>2</sub>O(l) ⇌ H<sub>3</sub>O<sup>+</sup>(aq) + X<sup>−</sup>(aq)</span>',
+        subparts: [
+          { label: 'a. Write the expression for K<sub>a</sub>.', ans: 'K<sub>a</sub> = [H<sub>3</sub>O<sup>+</sup>][X<sup>−</sup>] / [HX]' },
+          { label: 'b. Determine the equilibrium concentrations of HX and X<sup>−</sup>.', ans: '[X<sup>−</sup>] = [H<sub>3</sub>O<sup>+</sup>] = 4.5 × 10<sup>−3</sup> M; [HX] = 0.0500 − 0.0045 = 0.0455 M' },
+          { label: 'c. Calculate the value of K<sub>a</sub>.', ans: 'K<sub>a</sub> = (4.5 × 10<sup>−3</sup>)<sup>2</sup> ÷ 0.0455 = 4.45 × 10<sup>−4</sup>' },
+          { label: 'd. Calculate pK<sub>a</sub>.', ans: 'pK<sub>a</sub> = −log(4.45 × 10<sup>−4</sup>) = 3.35' },
+          { label: 'e. Calculate the percent ionization of HX.', ans: '% ionization = (4.5 × 10<sup>−3</sup> ÷ 0.0500) × 100 = 9.0%' }
+        ]
+      },
+      {
+        id: 40, part: 'B', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'frq',
+        title: 'Determining K<sub>b</sub> and pK<sub>b</sub>',
+        q: 'Methylamine, CH<sub>3</sub>NH<sub>2</sub>, is a weak base. A student prepares a 0.100 M methylamine solution. The equilibrium hydroxide ion concentration is 6.6 × 10<sup>−3</sup> M.<br><span class="mono text-sm">CH<sub>3</sub>NH<sub>2</sub>(aq) + H<sub>2</sub>O(l) ⇌ CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>(aq) + OH<sup>−</sup>(aq)</span>',
+        subparts: [
+          { label: 'a. Write the expression for K<sub>b</sub>.', ans: 'K<sub>b</sub> = [CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>][OH<sup>−</sup>] / [CH<sub>3</sub>NH<sub>2</sub>]' },
+          { label: 'b. Calculate the equilibrium concentrations of CH<sub>3</sub>NH<sub>2</sub> and CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>.', ans: '[CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>] = [OH<sup>−</sup>] = 6.6 × 10<sup>−3</sup> M; [CH<sub>3</sub>NH<sub>2</sub>] = 0.100 − 0.0066 = 0.0934 M' },
+          { label: 'c. Calculate K<sub>b</sub> for methylamine.', ans: 'K<sub>b</sub> = (6.6 × 10<sup>−3</sup>)<sup>2</sup> ÷ 0.0934 = 4.66 × 10<sup>−4</sup>' },
+          { label: 'd. Calculate pK<sub>b</sub>.', ans: 'pK<sub>b</sub> = −log(4.66 × 10<sup>−4</sup>) = 3.33' },
+          { label: 'e. Explain why methylamine is classified as a weak base.', ans: 'Only a small fraction (6.6%) ionizes; K<sub>b</sub> is much less than 1, so it partially ionizes.' }
+        ]
+      },
+      {
+        id: 41, part: 'B', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'frq',
+        title: 'Determining K<sub>b</sub> and pK<sub>b</sub>',
+        q: 'A student prepares a 0.0500 M ammonia solution. The equilibrium hydroxide ion concentration is 9.5 × 10<sup>−4</sup> M.<br><span class="mono text-sm">NH<sub>3</sub>(aq) + H<sub>2</sub>O(l) ⇌ NH<sub>4</sub><sup>+</sup>(aq) + OH<sup>−</sup>(aq)</span>',
+        subparts: [
+          { label: 'a. Write the expression for K<sub>b</sub>.', ans: 'K<sub>b</sub> = [NH<sub>4</sub><sup>+</sup>][OH<sup>−</sup>] / [NH<sub>3</sub>]' },
+          { label: 'b. Calculate the equilibrium concentrations of NH<sub>3</sub> and NH<sub>4</sub><sup>+</sup>.', ans: '[NH<sub>4</sub><sup>+</sup>] = [OH<sup>−</sup>] = 9.5 × 10<sup>−4</sup> M; [NH<sub>3</sub>] = 0.0500 − 0.00095 = 0.04905 M' },
+          { label: 'c. Calculate K<sub>b</sub> for ammonia.', ans: 'K<sub>b</sub> = (9.5 × 10<sup>−4</sup>)<sup>2</sup> ÷ 0.04905 = 1.84 × 10<sup>−5</sup>' },
+          { label: 'd. Calculate pK<sub>b</sub>.', ans: 'pK<sub>b</sub> = −log(1.84 × 10<sup>−5</sup>) = 4.74' },
+          { label: 'e. Explain why ammonia is classified as a weak base.', ans: 'Only about 1.9% of NH<sub>3</sub> molecules accept H<sup>+</sup> from water; K<sub>b</sub> is small, so ionization is partial.' }
+        ]
+      },
+      {
+        id: 42, part: 'B', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'frq',
+        title: 'Relationship Between K<sub>a</sub>, K<sub>b</sub>, pK<sub>a</sub> and pK<sub>b</sub>',
+        q: 'Hydrofluoric acid (HF) is a weak acid. Its conjugate base is the fluoride ion (F<sup>−</sup>). At 25°C, K<sub>a</sub> for HF is 6.8 × 10<sup>−4</sup>.',
+        subparts: [
+          { label: 'a. Write the equation for the reaction of HF with water.', ans: 'HF(aq) + H<sub>2</sub>O(l) ⇌ H<sub>3</sub>O<sup>+</sup>(aq) + F<sup>−</sup>(aq)' },
+          { label: 'b. Calculate the pK<sub>a</sub> of HF.', ans: 'pK<sub>a</sub> = −log(6.8 × 10<sup>−4</sup>) = 3.17' },
+          { label: 'c. Write the equation for the reaction of the fluoride ion with water.', ans: 'F<sup>−</sup>(aq) + H<sub>2</sub>O(l) ⇌ HF(aq) + OH<sup>−</sup>(aq)' },
+          { label: 'd. Calculate K<sub>b</sub> for F<sup>−</sup> using K<sub>a</sub>K<sub>b</sub> = K<sub>w</sub> (K<sub>w</sub> = 1.0 × 10<sup>−14</sup>).', ans: 'K<sub>b</sub> = K<sub>w</sub> ÷ K<sub>a</sub> = (1.0 × 10<sup>−14</sup>) ÷ (6.8 × 10<sup>−4</sup>) = 1.47 × 10<sup>−11</sup>' },
+          { label: 'e. Calculate pK<sub>b</sub> for F<sup>−</sup>.', ans: 'pK<sub>b</sub> = −log(1.47 × 10<sup>−11</sup>) = 10.83 (Check: 3.17 + 10.83 = 14.00)' },
+          { label: 'f. Explain why F<sup>−</sup> acts as a weak base in water.', ans: 'K<sub>b</sub> is very small, so F<sup>−</sup> accepts H<sup>+</sup> from water only to a very small extent.' }
+        ]
+      },
+      {
+        id: 43, part: 'B', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'frq',
+        title: 'Relationship Between K<sub>a</sub>, K<sub>b</sub>, pK<sub>a</sub> and pK<sub>b</sub>',
+        q: 'Hydrocyanic acid (HCN) is a very weak acid. Its conjugate base is the cyanide ion (CN<sup>−</sup>). At 25°C, K<sub>a</sub> for HCN is 6.2 × 10<sup>−10</sup>.',
+        subparts: [
+          { label: 'a. Write the equation for the reaction of HCN with water.', ans: 'HCN(aq) + H<sub>2</sub>O(l) ⇌ H<sub>3</sub>O<sup>+</sup>(aq) + CN<sup>−</sup>(aq)' },
+          { label: 'b. Calculate the pK<sub>a</sub> of HCN.', ans: 'pK<sub>a</sub> = −log(6.2 × 10<sup>−10</sup>) = 9.21' },
+          { label: 'c. Write the equation for the reaction of the cyanide ion with water.', ans: 'CN<sup>−</sup>(aq) + H<sub>2</sub>O(l) ⇌ HCN(aq) + OH<sup>−</sup>(aq)' },
+          { label: 'd. Calculate K<sub>b</sub> for CN<sup>−</sup>.', ans: 'K<sub>b</sub> = (1.0 × 10<sup>−14</sup>) ÷ (6.2 × 10<sup>−10</sup>) = 1.61 × 10<sup>−5</sup>' },
+          { label: 'e. Calculate pK<sub>b</sub> for CN<sup>−</sup>.', ans: 'pK<sub>b</sub> = −log(1.61 × 10<sup>−5</sup>) = 4.79' },
+          { label: 'f. Compare the base strength of CN<sup>−</sup> with F<sup>−</sup> (K<sub>b</sub> = 1.47 × 10<sup>−11</sup>). Explain.', ans: 'CN<sup>−</sup> is the stronger base (larger K<sub>b</sub>). HCN is a much weaker acid than HF, so its conjugate base is stronger.' }
+        ]
+      },
+      {
+        id: 44, part: 'B', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'frq',
+        title: 'Comparing Acid Strength Using Experimental Data',
+        q: 'Two weak monoprotic acids, HX and HY, are investigated. Use the data below to determine and compare their acid strengths.',
+        table: {
+          headers: ['Property', 'Acid HX', 'Acid HY'],
+          rows: [
+            ['Initial acid concentration', '0.200 M', '0.200 M'],
+            ['Equilibrium [H<sub>3</sub>O<sup>+</sup>]', '3.0 × 10<sup>−3</sup> M', '8.0 × 10<sup>−4</sup> M']
+          ]
+        },
+        subparts: [
+          { label: 'a. Determine the equilibrium concentration of undissociated acid for HX and HY.', ans: '[HX] = 0.200 − 0.0030 = 0.197 M; [HY] = 0.200 − 0.0008 = 0.1992 M' },
+          { label: 'b. Calculate K<sub>a</sub> for each acid.', ans: 'K<sub>a</sub>(HX) = (3.0 × 10<sup>−3</sup>)<sup>2</sup> ÷ 0.197 = 4.57 × 10<sup>−5</sup>; K<sub>a</sub>(HY) = (8.0 × 10<sup>−4</sup>)<sup>2</sup> ÷ 0.1992 = 3.21 × 10<sup>−6</sup>' },
+          { label: 'c. Calculate pK<sub>a</sub> for each acid.', ans: 'pK<sub>a</sub>(HX) = 4.34; pK<sub>a</sub>(HY) = 5.49' },
+          { label: 'd. Identify the stronger acid and justify your answer using the calculated K<sub>a</sub> values.', ans: 'HX is the stronger acid because its K<sub>a</sub> is larger (4.57 × 10<sup>−5</sup> > 3.21 × 10<sup>−6</sup>), so it ionizes more.' },
+          { label: 'e. Explain the relationship between K<sub>a</sub> and pK<sub>a</sub>.', ans: 'pK<sub>a</sub> = −log K<sub>a</sub>. A larger K<sub>a</sub> gives a smaller pK<sub>a</sub>, so a stronger acid has a lower pK<sub>a</sub>.' }
+        ]
+      },
+      {
+        id: 45, part: 'B', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'frq',
+        title: 'Comparing Acid Strength Using Experimental Data (UAE Lab)',
+        q: 'Two weak monoprotic acids, HP and HQ, are tested in a UAE water-quality laboratory.',
+        table: {
+          headers: ['Property', 'Acid HP', 'Acid HQ'],
+          rows: [
+            ['Initial acid concentration', '0.0500 M', '0.0500 M'],
+            ['Equilibrium [H<sub>3</sub>O<sup>+</sup>]', '1.2 × 10<sup>−3</sup> M', '3.0 × 10<sup>−3</sup> M']
+          ]
+        },
+        subparts: [
+          { label: 'a. Calculate the percent ionization of each acid.', ans: 'HP: (1.2 × 10<sup>−3</sup> ÷ 0.0500) × 100 = 2.4%; HQ: (3.0 × 10<sup>−3</sup> ÷ 0.0500) × 100 = 6.0%' },
+          { label: 'b. Calculate K<sub>a</sub> for each acid.', ans: 'K<sub>a</sub>(HP) = (1.2 × 10<sup>−3</sup>)<sup>2</sup> ÷ 0.0488 = 2.95 × 10<sup>−5</sup>; K<sub>a</sub>(HQ) = (3.0 × 10<sup>−3</sup>)<sup>2</sup> ÷ 0.0470 = 1.91 × 10<sup>−4</sup>' },
+          { label: 'c. Calculate pK<sub>a</sub> for each acid.', ans: 'pK<sub>a</sub>(HP) = 4.53; pK<sub>a</sub>(HQ) = 3.72' },
+          { label: 'd. Identify the stronger acid and justify your answer.', ans: 'HQ is stronger: it has a higher percent ionization (6.0% vs 2.4%), a larger K<sub>a</sub>, and a smaller pK<sub>a</sub>.' }
+        ]
+      },
+      {
+        id: 46, part: 'B', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'frq',
+        title: 'UAE Drinking Water — K<sub>a</sub> from Percent Ionization',
+        q: 'A water-quality laboratory in the UAE tests a weak acid in a water sample. The acid has a concentration of 0.150 M and is 1.20% ionized at 298 K.',
+        subparts: [
+          { label: 'a. Calculate [H<sub>3</sub>O<sup>+</sup>] at equilibrium.', ans: '[H<sub>3</sub>O<sup>+</sup>] = 0.150 × (1.20 ÷ 100) = 1.80 × 10<sup>−3</sup> M' },
+          { label: 'b. Calculate K<sub>a</sub> of the weak acid.', ans: '[A<sup>−</sup>] = 1.80 × 10<sup>−3</sup> M; [HA] = 0.150 − 0.0018 = 0.1482 M → K<sub>a</sub> = (1.80 × 10<sup>−3</sup>)<sup>2</sup> ÷ 0.1482 = 2.19 × 10<sup>−5</sup>' },
+          { label: 'c. Calculate K<sub>b</sub> of its conjugate base.', ans: 'K<sub>b</sub> = (1.0 × 10<sup>−14</sup>) ÷ (2.19 × 10<sup>−5</sup>) = 4.57 × 10<sup>−10</sup>' },
+          { label: 'd. Explain what the value of K<sub>b</sub> indicates.', ans: 'The very small K<sub>b</sub> shows the conjugate base is a very weak base.' }
+        ]
+      },
+      {
+        id: 47, part: 'B', lesson: 1, lessonTitle: 'Lesson 1 — Strengths of Acids and Bases', type: 'frq',
+        title: 'UAE Desalination — Comparing Conjugate Bases',
+        q: 'A desalination plant team compares two weak acids found during water analysis. At 298 K, K<sub>w</sub> = 1.0 × 10<sup>−14</sup>.',
+        table: {
+          headers: ['Acid', 'K<sub>a</sub>'],
+          rows: [
+            ['Acid A', '3.5 × 10<sup>−4</sup>'],
+            ['Acid B', '2.0 × 10<sup>−8</sup>']
+          ]
+        },
+        subparts: [
+          { label: 'a. Calculate K<sub>b</sub> for the conjugate base of Acid A.', ans: 'K<sub>b</sub> = (1.0 × 10<sup>−14</sup>) ÷ (3.5 × 10<sup>−4</sup>) = 2.86 × 10<sup>−11</sup>' },
+          { label: 'b. Calculate K<sub>b</sub> for the conjugate base of Acid B.', ans: 'K<sub>b</sub> = (1.0 × 10<sup>−14</sup>) ÷ (2.0 × 10<sup>−8</sup>) = 5.0 × 10<sup>−7</sup>' },
+          { label: 'c. Analyze the values and explain which conjugate base is stronger.', ans: 'Acid B’s conjugate base is stronger (larger K<sub>b</sub>). Acid B is the weaker acid, so its conjugate base is stronger (K<sub>a</sub> × K<sub>b</sub> = K<sub>w</sub>).' }
+        ]
+      },
+
+      // Lesson 2: Neutralization Reactions and Titrations (Q48-Q56)
+      {
+        id: 48, part: 'B', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'frq',
+        title: 'Neutralization Reactions: UAE Real-Life Problems',
+        q: 'For each situation, write the word equation and the balanced chemical equation.',
+        subparts: [
+          { label: 'a. Industrial wastewater in Fujairah: potassium hydroxide neutralizes nitric acid. Identify the salt formed.', ans: 'Word: Potassium hydroxide + nitric acid → potassium nitrate + water<br>Balanced: KOH + HNO<sub>3</sub> → KNO<sub>3</sub> + H<sub>2</sub>O | Salt: potassium nitrate (KNO<sub>3</sub>)' },
+          { label: 'b. Antacid: aluminium hydroxide reacts with excess stomach acid (HCl). Identify the acid, base and salt.', ans: 'Word: Aluminium hydroxide + hydrochloric acid → aluminium chloride + water<br>Balanced: Al(OH)<sub>3</sub> + 3HCl → AlCl<sub>3</sub> + 3H<sub>2</sub>O | Acid: HCl; Base: Al(OH)<sub>3</sub>; Salt: AlCl<sub>3</sub>' },
+          { label: 'c. Farm in Liwa: magnesium carbonate reacts with hydrochloric acid in a lab test. Identify the gas released.', ans: 'Word: Magnesium carbonate + hydrochloric acid → magnesium chloride + water + carbon dioxide<br>Balanced: MgCO<sub>3</sub> + 2HCl → MgCl<sub>2</sub> + H<sub>2</sub>O + CO<sub>2</sub> | Gas: carbon dioxide (CO<sub>2</sub>)' }
+        ]
+      },
+      {
+        id: 49, part: 'B', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'frq',
+        title: 'Neutralization Reactions: UAE Real-Life Problems',
+        q: 'For each situation, write the word equation and the balanced chemical equation.',
+        subparts: [
+          { label: 'a. Wastewater plant in Jebel Ali: calcium hydroxide (lime) neutralizes sulfuric acid. Identify the salt formed.', ans: 'Word: Calcium hydroxide + sulfuric acid → calcium sulfate + water<br>Balanced: Ca(OH)<sub>2</sub> + H<sub>2</sub>SO<sub>4</sub> → CaSO<sub>4</sub> + 2H<sub>2</sub>O | Salt: calcium sulfate (CaSO<sub>4</sub>)' },
+          { label: 'b. School laboratory in Dubai: baking soda (NaHCO<sub>3</sub>) is used to clean up a hydrochloric acid spill.', ans: 'Word: Sodium hydrogen carbonate + hydrochloric acid → sodium chloride + water + carbon dioxide<br>Balanced: NaHCO<sub>3</sub> + HCl → NaCl + H<sub>2</sub>O + CO<sub>2</sub>' },
+          { label: 'c. Acid rain (H<sub>2</sub>SO<sub>4</sub>) reacts with a marble (CaCO<sub>3</sub>) statue. Explain why the statue is damaged.', ans: 'CaCO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub> → CaSO<sub>4</sub> + H<sub>2</sub>O + CO<sub>2</sub>. The marble is converted into CaSO<sub>4</sub> and CO<sub>2</sub> escapes, so the surface slowly dissolves and becomes rough and weak.' }
+        ]
+      },
+      {
+        id: 50, part: 'B', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'frq',
+        title: 'Titration of a Weak Acid’s Salt',
+        q: 'A student prepares a solution of sodium methanoate, HCOONa, used in some food applications in the UAE. A 20.0 mL sample is titrated with 0.120 M HCl. A volume of 15.0 mL of HCl is required to reach the equivalence point.<br><span class="mono text-sm">HCOO<sup>−</sup>(aq) + H<sup>+</sup>(aq) → HCOOH(aq)</span>',
+        subparts: [
+          { label: 'a. Calculate the moles of HCl used.', ans: 'n = 0.120 × 0.0150 = 1.80 × 10<sup>−3</sup> mol' },
+          { label: 'b. Calculate the molar concentration of sodium methanoate.', ans: 'n(HCOO<sup>−</sup>) = 1.80 × 10<sup>−3</sup> mol (1 : 1) → M = 1.80 × 10<sup>−3</sup> ÷ 0.0200 = 0.0900 M' },
+          { label: 'c. Explain why the reaction between HCOO<sup>−</sup> and H<sup>+</sup> proceeds.', ans: 'HCOO<sup>−</sup> is the conjugate base of the weak acid HCOOH, so it readily accepts H<sup>+</sup> from the strong acid HCl to form HCOOH.' }
+        ]
+      },
+      {
+        id: 51, part: 'B', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'frq',
+        title: 'Titration of a Weak Base',
+        q: 'A student prepares an aqueous solution of methylamine, CH<sub>3</sub>NH<sub>2</sub>(aq). A 25.0 mL sample is titrated with 0.200 M HCl. The equivalence point is reached after adding 18.75 mL of HCl.',
+        subparts: [
+          { label: 'a. Write the balanced equation for the reaction.', ans: 'CH<sub>3</sub>NH<sub>2</sub> + HCl → CH<sub>3</sub>NH<sub>3</sub>Cl' },
+          { label: 'b. Calculate the molar concentration of CH<sub>3</sub>NH<sub>2</sub>.', ans: 'n(HCl) = 0.200 × 0.01875 = 3.75 × 10<sup>−3</sup> mol; n(CH<sub>3</sub>NH<sub>2</sub>) = 3.75 × 10<sup>−3</sup> mol (1 : 1) → M = 3.75 × 10<sup>−3</sup> ÷ 0.0250 = 0.150 M' }
+        ]
+      },
+      {
+        id: 52, part: 'B', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'frq',
+        title: 'Concentration of a Weak Acid',
+        q: 'A student investigates propanoic acid, CH<sub>3</sub>CH<sub>2</sub>COOH. A 20.0 mL sample is titrated with 0.150 M NaOH. A volume of 14.60 mL of NaOH is required to reach the equivalence point.',
+        subparts: [
+          { label: 'a. Calculate the molar concentration of propanoic acid.', ans: 'n(NaOH) = 0.150 × 0.01460 = 2.19 × 10<sup>−3</sup> mol; n(acid) = 2.19 × 10<sup>−3</sup> mol (1 : 1) → M = 2.19 × 10<sup>−3</sup> ÷ 0.0200 = 0.110 M' },
+          { label: 'b. Which indicator suits this titration (phenolphthalein or methyl orange)? Explain.', ans: 'Phenolphthalein. A weak acid–strong base titration has its equivalence point above pH 7, which matches phenolphthalein’s colour-change range.' }
+        ]
+      },
+      {
+        id: 53, part: 'B', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'frq',
+        title: 'Acid Rain Titration (2 : 1 Ratio)',
+        q: 'A 20.0 mL sample of acid rain requires 4.80 mL of 0.0500 M NaOH to reach the endpoint. Assume the acidity is caused by sulfuric acid.<br><span class="mono text-sm">H<sub>2</sub>SO<sub>4</sub> + 2NaOH → Na<sub>2</sub>SO<sub>4</sub> + 2H<sub>2</sub>O</span>',
+        subparts: [
+          { label: 'a. Calculate the moles of NaOH used.', ans: 'n = 0.0500 × 0.00480 = 2.40 × 10<sup>−4</sup> mol' },
+          { label: 'b. Calculate the moles of H<sub>2</sub>SO<sub>4</sub>.', ans: 'n(H<sub>2</sub>SO<sub>4</sub>) = 2.40 × 10<sup>−4</sup> ÷ 2 = 1.20 × 10<sup>−4</sup> mol' },
+          { label: 'c. Calculate the concentration of H<sub>2</sub>SO<sub>4</sub>.', ans: 'M = 1.20 × 10<sup>−4</sup> ÷ 0.0200 = 6.00 × 10<sup>−3</sup> M' }
+        ]
+      },
+      {
+        id: 54, part: 'B', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'frq',
+        title: 'Citric Acid Titration (1 : 3 Ratio)',
+        q: 'A 20.0 mL sample of citric acid (C<sub>6</sub>H<sub>8</sub>O<sub>7</sub>) from a juice drink is titrated with 0.200 M NaOH. It requires 21.0 mL of NaOH to reach the endpoint. Citric acid reacts with NaOH in a 1 : 3 molar ratio.',
+        subparts: [
+          { label: 'a. Calculate the moles of NaOH used.', ans: 'n = 0.200 × 0.0210 = 4.20 × 10<sup>−3</sup> mol' },
+          { label: 'b. Calculate the moles of citric acid.', ans: 'n(C<sub>6</sub>H<sub>8</sub>O<sub>7</sub>) = 4.20 × 10<sup>−3</sup> ÷ 3 = 1.40 × 10<sup>−3</sup> mol' },
+          { label: 'c. Calculate the concentration of citric acid.', ans: 'M = 1.40 × 10<sup>−3</sup> ÷ 0.0200 = 0.0700 M' }
+        ]
+      },
+      {
+        id: 55, part: 'B', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'frq',
+        title: 'Experiment: Strong Acid – Strong Base Titration',
+        q: '10.0 mL of HCl is pipetted into a conical flask with 2 drops of phenolphthalein and titrated with 0.100 M NaOH from a burette. Three trials give NaOH volumes of 12.40 mL, 12.30 mL and 12.35 mL.',
+        subparts: [
+          { label: 'a. Identify the titrant and the analyte.', ans: 'Titrant: NaOH (in the burette); Analyte: HCl (in the conical flask)' },
+          { label: 'b. Calculate the average volume of NaOH used.', ans: 'Average = (12.40 + 12.30 + 12.35) ÷ 3 = 12.35 mL' },
+          { label: 'c. Calculate the concentration of HCl using M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub>.', ans: 'M<sub>1</sub> = (0.100 × 12.35) ÷ 10.0 = 0.124 M' },
+          { label: 'd. State the colour change at the endpoint.', ans: 'Colourless to (pale) pink' },
+          { label: 'e. Why is the burette rinsed with NaOH before filling?', ans: 'To remove water droplets that would dilute the NaOH solution and change its concentration.' }
+        ]
+      },
+      {
+        id: 56, part: 'B', lesson: 2, lessonTitle: 'Lesson 2 — Neutralization Reactions and Titrations', type: 'frq',
+        title: 'Titration Curve',
+        q: 'A student titrates HCl with NaOH using a pH probe and plots a titration curve.',
+        subparts: [
+          { label: 'a. What is the pH at the equivalence point? Explain.', ans: 'pH = 7. HCl and NaOH react 1 : 1 to form NaCl, a neutral salt.' },
+          { label: 'b. Describe the pH before the equivalence point.', ans: 'pH < 7: excess H<sub>3</sub>O<sup>+</sup> remains, so the solution is acidic.' },
+          { label: 'c. Describe the pH after the equivalence point.', ans: 'pH > 7: excess OH<sup>−</sup> from the titrant makes the solution basic.' },
+          { label: 'd. Differentiate between the endpoint and the equivalence point.', ans: 'Equivalence point: acid and base have reacted in the stoichiometric ratio. Endpoint: the indicator changes colour.' }
+        ]
+      },
+
+      // Lesson 3: Buffers and Henderson-Hasselbalch Equation (Q57-Q67)
+      {
+        id: 57, part: 'B', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'frq',
+        title: 'Identify Buffer Components',
+        q: 'A student prepares four aqueous solutions.',
+        table: {
+          headers: ['Solution', 'Components'],
+          rows: [
+            ['A', 'HCOOH + HCOONa'],
+            ['B', 'HNO<sub>3</sub> + NaNO<sub>3</sub>'],
+            ['C', 'CH<sub>3</sub>NH<sub>2</sub> + CH<sub>3</sub>NH<sub>3</sub>Cl'],
+            ['D', 'KOH + KCl']
+          ]
+        },
+        subparts: [
+          { label: 'a. Identify the two solutions that act as buffers.', ans: 'Solutions A and C' },
+          { label: 'b. Identify the weak acid and its conjugate base in Solution A.', ans: 'Weak acid: HCOOH; Conjugate base: HCOO<sup>−</sup>' },
+          { label: 'c. Identify the weak base and its conjugate acid in Solution C.', ans: 'Weak base: CH<sub>3</sub>NH<sub>2</sub>; Conjugate acid: CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>' },
+          { label: 'd. Explain why Solution B does not act as a buffer.', ans: 'HNO<sub>3</sub> is a strong acid and NO<sub>3</sub><sup>−</sup> is too weak a base to react with added H<sub>3</sub>O<sup>+</sup>, so there is no weak acid/conjugate base pair.' }
+        ]
+      },
+      {
+        id: 58, part: 'B', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'frq',
+        title: 'Identify Buffer Components',
+        q: 'Study the four solutions below.',
+        table: {
+          headers: ['Solution', 'Components'],
+          rows: [
+            ['P', 'H<sub>2</sub>CO<sub>3</sub> + NaHCO<sub>3</sub>'],
+            ['Q', 'HCl + KCl'],
+            ['R', 'NH<sub>3</sub> + NH<sub>4</sub>NO<sub>3</sub>'],
+            ['S', 'CH<sub>3</sub>COOH + NaCl']
+          ]
+        },
+        subparts: [
+          { label: 'a. Identify the two solutions that act as buffers.', ans: 'Solutions P and R' },
+          { label: 'b. Classify each buffer as acidic or basic.', ans: 'P: acidic buffer (weak acid + conjugate base); R: basic buffer (weak base + conjugate acid)' },
+          { label: 'c. Explain why Solution S is not a buffer.', ans: 'S contains a weak acid (CH<sub>3</sub>COOH) but no conjugate base (Cl<sup>−</sup> is not the conjugate base of CH<sub>3</sub>COOH).' }
+        ]
+      },
+      {
+        id: 59, part: 'B', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'frq',
+        title: 'Buffer Action',
+        q: 'A buffer contains methanoic acid, HCOOH, and sodium methanoate, HCOONa.',
+        subparts: [
+          { label: 'a. Write the equilibrium equation for methanoic acid.', ans: 'HCOOH(aq) + H<sub>2</sub>O(l) ⇌ HCOO<sup>−</sup>(aq) + H<sub>3</sub>O<sup>+</sup>(aq)' },
+          { label: 'b. Explain how the buffer responds when a small amount of HCl is added.', ans: 'H<sub>3</sub>O<sup>+</sup> + HCOO<sup>−</sup> → HCOOH + H<sub>2</sub>O. The added H<sub>3</sub>O<sup>+</sup> is consumed by HCOO<sup>−</sup>.' },
+          { label: 'c. Explain how the buffer responds when a small amount of NaOH is added.', ans: 'OH<sup>−</sup> + HCOOH → HCOO<sup>−</sup> + H<sub>2</sub>O. The added OH<sup>−</sup> is consumed by HCOOH.' },
+          { label: 'd. Explain why the pH changes only slightly after either addition.', ans: 'The added strong H<sub>3</sub>O<sup>+</sup> or OH<sup>−</sup> is converted into a weak species, so [H<sub>3</sub>O<sup>+</sup>] stays almost constant.' }
+        ]
+      },
+      {
+        id: 60, part: 'B', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'frq',
+        title: 'Buffer Action in a Basic Buffer',
+        q: 'A buffer contains ammonia, NH<sub>3</sub>, and ammonium chloride, NH<sub>4</sub>Cl.',
+        subparts: [
+          { label: 'a. Write the equilibrium equation for ammonia.', ans: 'NH<sub>3</sub>(aq) + H<sub>2</sub>O(l) ⇌ NH<sub>4</sub><sup>+</sup>(aq) + OH<sup>−</sup>(aq)' },
+          { label: 'b. Explain how the buffer responds when a small amount of HCl is added.', ans: 'H<sub>3</sub>O<sup>+</sup> + NH<sub>3</sub> → NH<sub>4</sub><sup>+</sup> + H<sub>2</sub>O (NH<sub>3</sub> neutralizes added H<sub>3</sub>O<sup>+</sup>).' },
+          { label: 'c. Explain how the buffer responds when a small amount of NaOH is added.', ans: 'OH<sup>−</sup> + NH<sub>4</sub><sup>+</sup> → NH<sub>3</sub> + H<sub>2</sub>O (NH<sub>4</sub><sup>+</sup> neutralizes added OH<sup>−</sup>).' },
+          { label: 'd. Identify the weak base and its conjugate acid.', ans: 'Weak base: NH<sub>3</sub>; Conjugate acid: NH<sub>4</sub><sup>+</sup>' }
+        ]
+      },
+      {
+        id: 61, part: 'B', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'frq',
+        title: 'Analyze Experimental Data',
+        q: 'A student adds equal small amounts of HCl and NaOH separately to a buffer and to distilled water.',
+        table: {
+          headers: ['Solution', 'Initial pH', 'After HCl', 'After NaOH'],
+          rows: [
+            ['Buffer', '5.20', '5.10', '5.31'],
+            ['Distilled water', '7.00', '2.70', '11.30']
+          ]
+        },
+        subparts: [
+          { label: 'a. Calculate the pH change in the buffer after HCl and after NaOH.', ans: 'After HCl: 5.10 − 5.20 = −0.10; After NaOH: 5.31 − 5.20 = +0.11' },
+          { label: 'b. Calculate the pH change in distilled water after HCl and after NaOH.', ans: 'After HCl: 2.70 − 7.00 = −4.30; After NaOH: 11.30 − 7.00 = +4.30' },
+          { label: 'c. Identify which solution resists pH changes more effectively.', ans: 'The buffer solution' },
+          { label: 'd. Use the data to justify your conclusion.', ans: 'The buffer changes by only ~0.1 pH unit, whereas distilled water changes drastically by 4.30 pH units.' }
+        ]
+      },
+      {
+        id: 62, part: 'B', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'frq',
+        title: 'Compare Buffer Capacity',
+        q: 'Two buffer solutions have the following results after adding 5.0 mL of 0.10 M HCl.',
+        table: {
+          headers: ['Buffer', 'Initial pH', 'Final pH'],
+          rows: [
+            ['Buffer P', '4.80', '4.72'],
+            ['Buffer Q', '4.80', '4.35']
+          ]
+        },
+        subparts: [
+          { label: 'a. Calculate the pH change for each buffer.', ans: 'Buffer P: 4.80 − 4.72 = 0.08 (ΔpH = −0.08); Buffer Q: 4.80 − 4.35 = 0.45 (ΔpH = −0.45)' },
+          { label: 'b. Identify which buffer has the greater resistance to pH change.', ans: 'Buffer P' },
+          { label: 'c. Explain your answer using the experimental data.', ans: 'Buffer P’s pH changed by only 0.08, showing a greater buffer capacity (higher concentrations of weak acid and conjugate base).' },
+          { label: 'd. Predict what may happen if a much larger amount of HCl is added.', ans: 'The conjugate base would be completely used up, buffer capacity would be exceeded, and the pH would drop sharply.' }
+        ]
+      },
+      {
+        id: 63, part: 'B', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'frq',
+        title: 'Henderson-Hasselbalch: Calculating Buffer pH',
+        q: 'Ethanoic acid buffers: pK<sub>a</sub> of CH<sub>3</sub>COOH = 4.74. Use <span class="mono">pH = pK<sub>a</sub> + log([A<sup>−</sup>]/[HA])</span>.',
+        subparts: [
+          { label: 'a. [CH<sub>3</sub>COO<sup>−</sup>] = 0.25 M and [CH<sub>3</sub>COOH] = 0.25 M', ans: 'log(1) = 0 → pH = 4.74' },
+          { label: 'b. [CH<sub>3</sub>COO<sup>−</sup>] = 0.50 M and [CH<sub>3</sub>COOH] = 0.050 M', ans: 'log(10) = 1 → pH = 4.74 + 1 = 5.74' },
+          { label: 'c. [CH<sub>3</sub>COO<sup>−</sup>] = 0.020 M and [CH<sub>3</sub>COOH] = 0.20 M', ans: 'log(0.1) = −1 → pH = 4.74 − 1 = 3.74' },
+          { label: 'd. [CH<sub>3</sub>COO<sup>−</sup>] = 0.10 M and [CH<sub>3</sub>COOH] = 0.30 M', ans: 'pH = 4.74 + log(0.10 ÷ 0.30) = 4.74 − 0.48 = 4.26' },
+          { label: 'e. Fill in: when [A<sup>−</sup>] is greater than [HA], the pH is (above / below) the pK<sub>a</sub>.', ans: 'Above' }
+        ]
+      },
+      {
+        id: 64, part: 'B', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'frq',
+        title: 'Henderson-Hasselbalch: Methanoic Acid and Ammonia Buffers',
+        q: 'pK<sub>a</sub> of HCOOH = 3.75; pK<sub>b</sub> of NH<sub>3</sub> = 4.74.',
+        subparts: [
+          { label: 'a. Calculate the pH of a buffer with 0.40 M HCOO<sup>−</sup> and 0.20 M HCOOH.', ans: 'pH = 3.75 + log(0.40 ÷ 0.20) = 3.75 + 0.30 = 4.05' },
+          { label: 'b. Calculate the ratio [HCOO<sup>−</sup>]/[HCOOH] needed for pH 4.25.', ans: 'log(ratio) = 4.25 − 3.75 = 0.50 → Ratio = 10<sup>0.50</sup> = 3.16' },
+          { label: 'c. Calculate the pH of a basic buffer with 0.20 M NH<sub>3</sub> and 0.10 M NH<sub>4</sub><sup>+</sup>.', ans: 'pOH = pK<sub>b</sub> + log([BH<sup>+</sup>]/[B]) = 4.74 + log(0.10 ÷ 0.20) = 4.44 → pH = 14.00 − 4.44 = 9.56' }
+        ]
+      },
+      {
+        id: 65, part: 'B', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'frq',
+        title: 'Buffer Response to Added Acid',
+        q: 'A 1.0 L buffer contains 0.30 mol CH<sub>3</sub>COOH and 0.30 mol CH<sub>3</sub>COO<sup>−</sup> (pK<sub>a</sub> = 4.74). Then 0.030 mol HCl is added.',
+        subparts: [
+          { label: 'a. Calculate the pH before adding HCl.', ans: 'pH = 4.74 + log(0.30 ÷ 0.30) = 4.74' },
+          { label: 'b. Write the reaction that uses up the added acid and find the new amounts.', ans: 'H<sub>3</sub>O<sup>+</sup> + CH<sub>3</sub>COO<sup>−</sup> → CH<sub>3</sub>COOH + H<sub>2</sub>O | CH<sub>3</sub>COO<sup>−</sup>: 0.30 − 0.030 = 0.27 mol; CH<sub>3</sub>COOH: 0.30 + 0.030 = 0.33 mol' },
+          { label: 'c. Calculate the new pH.', ans: 'pH = 4.74 + log(0.27 ÷ 0.33) = 4.74 − 0.09 = 4.65' },
+          { label: 'd. The same HCl added to 1.0 L of pure water gives pH 1.52. Compare and explain.', ans: 'The buffer pH falls by only 0.09 units, whereas water falls from 7.00 to 1.52, because the buffer’s CH<sub>3</sub>COO<sup>−</sup> removes the added H<sub>3</sub>O<sup>+</sup>.' }
+        ]
+      },
+      {
+        id: 66, part: 'B', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'frq',
+        title: 'Buffer Response to Added Base',
+        q: 'A 1.0 L buffer contains 0.25 mol CH<sub>3</sub>COOH and 0.25 mol CH<sub>3</sub>COO<sup>−</sup> (pK<sub>a</sub> = 4.74). Then 0.050 mol NaOH is added.',
+        subparts: [
+          { label: 'a. Write the reaction that uses up the added base.', ans: 'OH<sup>−</sup> + CH<sub>3</sub>COOH → CH<sub>3</sub>COO<sup>−</sup> + H<sub>2</sub>O' },
+          { label: 'b. Calculate the new amounts of CH<sub>3</sub>COOH and CH<sub>3</sub>COO<sup>−</sup>.', ans: 'CH<sub>3</sub>COOH: 0.25 − 0.050 = 0.20 mol; CH<sub>3</sub>COO<sup>−</sup>: 0.25 + 0.050 = 0.30 mol' },
+          { label: 'c. Calculate the new pH.', ans: 'pH = 4.74 + log(0.30 ÷ 0.20) = 4.74 + 0.18 = 4.92' }
+        ]
+      },
+      {
+        id: 67, part: 'B', lesson: 3, lessonTitle: 'Lesson 3 — Buffers & Henderson-Hasselbalch', type: 'frq',
+        title: 'Buffers in Blood and in UAE Seawater',
+        q: 'The H<sub>2</sub>CO<sub>3</sub> / HCO<sub>3</sub><sup>−</sup> buffer has pK<sub>a</sub> = 6.35.',
+        subparts: [
+          { label: 'a. Blood has pH 7.40. Calculate [HCO<sub>3</sub><sup>−</sup>] / [H<sub>2</sub>CO<sub>3</sub>].', ans: 'log(ratio) = 7.40 − 6.35 = 1.05 → Ratio = 10<sup>1.05</sup> ≈ 11' },
+          { label: 'b. Arabian Gulf seawater has pH 8.10. Calculate [HCO<sub>3</sub><sup>−</sup>] / [H<sub>2</sub>CO<sub>3</sub>].', ans: 'log(ratio) = 8.10 − 6.35 = 1.75 → Ratio = 10<sup>1.75</sup> ≈ 56' },
+          { label: 'c. Explain what could happen to marine life if extra dissolved CO<sub>2</sub> overwhelms the seawater buffer.', ans: 'Extra CO<sub>2</sub> forms more H<sub>2</sub>CO<sub>3</sub> and H<sub>3</sub>O<sup>+</sup>, lowering the pH (ocean acidification). Corals and shellfish find it harder to build CaCO<sub>3</sub> shells and skeletons.' }
+        ]
+      }
+    ];
+
+    /* ========================================================================
+       2. APPLICATION STATE & PERSISTENCE
+       ======================================================================== */
+    let state = {
+      started: false,
+      currentIndex: 0,
+      filter: 'all',
+      filteredIds: QUESTIONS.map(q => q.id),
+      mcqAnswers: {},       // { [id]: selectedOptionIndex }
+      frqInputs: {},        // { [id]: { [subIdx]: text } }
+      frqRevealed: {},      // { [id]: boolean }
+      frqStatus: {},        // { [id]: 'mastered' | 'review' }
+      flagged: {},          // { [id]: boolean }
+      streak: 0,
+      prefs: {
+        theme: 'burgundy',
+        instantFeedback: true,
+        sound: true,
+        largeFont: false,
+        animSpeed: '0.36s'
+      }
+    };
+
+    // Load saved state if available
+    try {
+      const saved = localStorage.getItem('chem11_rev_state_v1');
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        state = { ...state, ...parsed, started: false };
+      }
+    } catch (e) {}
+
+    function saveState() {
+      try {
+        localStorage.setItem('chem11_rev_state_v1', JSON.stringify({
+          currentIndex: state.currentIndex,
+          mcqAnswers: state.mcqAnswers,
+          frqInputs: state.frqInputs,
+          frqRevealed: state.frqRevealed,
+          frqStatus: state.frqStatus,
+          flagged: state.flagged,
+          streak: state.streak,
+          prefs: state.prefs
+        }));
+      } catch (e) {}
+    }
+
+    /* ========================================================================
+       3. WEB AUDIO API TACTILE SOUND SYNTHESIZER
+       ======================================================================== */
+    let audioCtx = null;
+    function playTone(type) {
+      if (!state.prefs.sound) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        const now = audioCtx.currentTime;
+
+        if (type === 'click') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(520, now);
+          osc.frequency.exponentialRampToValueAtTime(260, now + 0.06);
+          gain.gain.setValueAtTime(0.08, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
+          osc.start(now);
+          osc.stop(now + 0.065);
+        } else if (type === 'correct') {
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(587.33, now);       // D5
+          osc.frequency.setValueAtTime(880, now + 0.08);     // A5
+          gain.gain.setValueAtTime(0.11, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+          osc.start(now);
+          osc.stop(now + 0.25);
+        } else if (type === 'wrong') {
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(210, now);
+          osc.frequency.linearRampToValueAtTime(150, now + 0.18);
+          gain.gain.setValueAtTime(0.07, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.19);
+          osc.start(now);
+          osc.stop(now + 0.2);
+        } else if (type === 'whoosh') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(320, now);
+          osc.frequency.exponentialRampToValueAtTime(640, now + 0.12);
+          gain.gain.setValueAtTime(0.06, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.13);
+          osc.start(now);
+          osc.stop(now + 0.14);
+        }
+      } catch (e) {}
+    }
+
+    /* ========================================================================
+       4. THEME & PREFERENCES MANAGEMENT
+       ======================================================================== */
+    function applyPreferences() {
+      document.documentElement.setAttribute('data-theme', state.prefs.theme || 'burgundy');
+      document.body.classList.toggle('font-large', !!state.prefs.largeFont);
+      document.documentElement.style.setProperty('--anim-speed', state.prefs.animSpeed || '0.36s');
+
+      // Update Settings UI inputs
+      const instEl = document.getElementById('toggleInstantFeedback');
+      const sndEl = document.getElementById('toggleSound');
+      const fntEl = document.getElementById('toggleFontSize');
+      const spdEl = document.getElementById('selectAnimSpeed');
+      if (instEl) instEl.checked = state.prefs.instantFeedback;
+      if (sndEl) sndEl.checked = state.prefs.sound;
+      if (fntEl) fntEl.checked = state.prefs.largeFont;
+      if (spdEl) spdEl.value = state.prefs.animSpeed;
+
+      // Highlight active theme button
+      document.querySelectorAll('.theme-btn').forEach(btn => {
+        const isSelected = btn.getAttribute('data-theme-btn') === state.prefs.theme;
+        btn.style.borderColor = isSelected ? 'var(--accent)' : 'var(--border-subtle)';
+        btn.style.background = isSelected ? 'var(--accent-soft)' : 'var(--bg-elevated)';
+      });
+    }
+
+    function setTheme(themeName) {
+      state.prefs.theme = themeName;
+      playTone('click');
+      applyPreferences();
+      saveState();
+    }
+
+    function updatePreferences() {
+      state.prefs.instantFeedback = document.getElementById('toggleInstantFeedback').checked;
+      state.prefs.sound = document.getElementById('toggleSound').checked;
+      state.prefs.largeFont = document.getElementById('toggleFontSize').checked;
+      state.prefs.animSpeed = document.getElementById('selectAnimSpeed').value;
+      applyPreferences();
+      saveState();
+      if (state.started) renderQuestion('none');
+    }
+
+    function toggleDrawer(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      playTone('click');
+      el.classList.toggle('hidden');
+      if (id === 'labModal' && !el.classList.contains('hidden')) {
+        updateTitrationLab();
+      }
+    }
+
+    /* ========================================================================
+       5. FRONT PAGE TO WORKSPACE TRANSITION
+       ======================================================================== */
+    function startWorksheet() {
+      playTone('whoosh');
+      const hero = document.getElementById('heroContent');
+      hero.classList.remove('animate-hero-in');
+      hero.classList.add('animate-hero-out');
+
+      setTimeout(() => {
+        document.getElementById('landingScreen').classList.add('hidden');
+        const ws = document.getElementById('workspaceScreen');
+        ws.classList.remove('hidden');
+        ws.classList.add('animate-workspace-in');
+
+        // Reveal top-right utility buttons
+        document.getElementById('btnOpenFormula').classList.remove('hidden');
+        document.getElementById('btnOpenFormula').classList.add('flex');
+        document.getElementById('btnOpenLab').classList.remove('hidden');
+        document.getElementById('btnOpenLab').classList.add('flex');
+
+        state.started = true;
+        applyFilterList();
+        renderQuestion('next');
+        updateHUD();
+      }, 480);
+    }
+
+    function returnToLanding() {
+      playTone('click');
+      state.started = false;
+      document.getElementById('workspaceScreen').classList.add('hidden');
+      document.getElementById('btnOpenFormula').classList.add('hidden');
+      document.getElementById('btnOpenFormula').classList.remove('flex');
+      document.getElementById('btnOpenLab').classList.add('hidden');
+      document.getElementById('btnOpenLab').classList.remove('flex');
+
+      const landing = document.getElementById('landingScreen');
+      const hero = document.getElementById('heroContent');
+      landing.classList.remove('hidden');
+      hero.classList.remove('animate-hero-out');
+      hero.classList.add('animate-hero-in');
+    }
+
+    /* ========================================================================
+       6. FILTERING & MATRIX NAVIGATION
+       ======================================================================== */
+    function setFilter(filterKey) {
+      playTone('click');
+      state.filter = filterKey;
+      applyFilterList();
+      state.currentIndex = 0;
+      renderQuestion('next');
+    }
+
+    function applyFilterList() {
+      let list = QUESTIONS;
+      if (state.filter === 'mcq') list = QUESTIONS.filter(q => q.part === 'A');
+      else if (state.filter === 'frq') list = QUESTIONS.filter(q => q.part === 'B');
+      else if (state.filter === 'lesson1') list = QUESTIONS.filter(q => q.lesson === 1);
+      else if (state.filter === 'lesson2') list = QUESTIONS.filter(q => q.lesson === 2);
+      else if (state.filter === 'lesson3') list = QUESTIONS.filter(q => q.lesson === 3);
+      else if (state.filter === 'review') {
+        list = QUESTIONS.filter(q => {
+          const isFlagged = !!state.flagged[q.id];
+          const isWrongMcq = q.type === 'mcq' && state.mcqAnswers[q.id] !== undefined && state.mcqAnswers[q.id] !== q.answer;
+          const isReviewFrq = q.type === 'frq' && state.frqStatus[q.id] === 'review';
+          return isFlagged || isWrongMcq || isReviewFrq;
+        });
+        if (list.length === 0) {
+          list = QUESTIONS;
+          state.filter = 'all';
+        }
+      }
+      state.filteredIds = list.map(q => q.id);
+
+      // Update Filter Pill Styling
+      document.querySelectorAll('.filter-pill').forEach(pill => {
+        const active = pill.getAttribute('data-filter') === state.filter;
+        pill.style.background = active ? 'var(--primary)' : 'var(--bg-surface)';
+        pill.style.color = active ? '#ffffff' : 'var(--text-muted)';
+        pill.style.border = active ? '1px solid var(--accent)' : '1px solid var(--border-subtle)';
+      });
+
+      renderMatrix();
+    }
+
+    function toggleMatrix() {
+      playTone('click');
+      const panel = document.getElementById('questionMatrixPanel');
+      panel.classList.toggle('hidden');
+      if (!panel.classList.contains('hidden')) renderMatrix();
+    }
+
+    function renderMatrix() {
+      const grid = document.getElementById('matrixGrid');
+      if (!grid) return;
+      grid.innerHTML = QUESTIONS.map(q => {
+        const isCurrent = state.filteredIds[state.currentIndex] === q.id;
+        let bg = 'var(--bg-surface)';
+        let border = 'var(--border-subtle)';
+        let color = 'var(--text-main)';
+
+        if (q.type === 'mcq' && state.mcqAnswers[q.id] !== undefined) {
+          if (state.mcqAnswers[q.id] === q.answer) {
+            bg = 'var(--success-bg)';
+            border = 'var(--success)';
+          } else {
+            bg = 'var(--danger-bg)';
+            border = 'var(--danger)';
+          }
+        } else if (q.type === 'frq' && state.frqStatus[q.id]) {
+          if (state.frqStatus[q.id] === 'mastered') {
+            bg = 'var(--success-bg)';
+            border = 'var(--success)';
+          } else {
+            bg = 'var(--danger-bg)';
+            border = 'var(--danger)';
+          }
+        }
+
+        if (state.flagged[q.id]) {
+          border = '#f59e0b';
+        }
+        if (isCurrent) {
+          bg = 'var(--primary)';
+          color = '#ffffff';
+          border = 'var(--accent)';
+        }
+
+        return `
+          <button onclick="jumpToQuestionId(${q.id})"
+            class="h-8 rounded-lg border mono text-xs font-bold flex items-center justify-center hover:scale-110 transition-transform"
+            style="background: ${bg}; border-color: ${border}; color: ${color};">
+            ${q.id}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function jumpToQuestionId(qId) {
+      playTone('click');
+      if (!state.filteredIds.includes(qId)) {
+        state.filter = 'all';
+        applyFilterList();
+      }
+      const idx = state.filteredIds.indexOf(qId);
+      if (idx !== -1) {
+        const dir = idx >= state.currentIndex ? 'next' : 'prev';
+        state.currentIndex = idx;
+        renderQuestion(dir);
+      }
+    }
+
+    /* ========================================================================
+       7. RENDER QUESTION CARD WITH SMOOTH SLIDE TRANSITIONS
+       ======================================================================== */
+    function navigateQuestion(delta) {
+      const nextIdx = state.currentIndex + delta;
+      if (nextIdx < 0) return;
+      if (nextIdx >= state.filteredIds.length) {
+        openSummaryModal();
+        return;
+      }
+
+      const dir = delta > 0 ? 'next' : 'prev';
+      const card = document.getElementById('questionCard');
+      playTone('click');
+
+      card.classList.remove('q-slide-in-next', 'q-slide-in-prev');
+      card.classList.add(dir === 'next' ? 'q-slide-out-next' : 'q-slide-out-prev');
+
+      setTimeout(() => {
+        state.currentIndex = nextIdx;
+        renderQuestion(dir);
+      }, 170);
+    }
+
+    function renderQuestion(animDir = 'next') {
+      const qId = state.filteredIds[state.currentIndex] || 1;
+      const q = QUESTIONS.find(item => item.id === qId);
+      const card = document.getElementById('questionCard');
+
+      // Reset animation classes
+      card.classList.remove('q-slide-out-next', 'q-slide-out-prev', 'q-slide-in-next', 'q-slide-in-prev');
+      void card.offsetWidth; // trigger reflow
+      if (animDir === 'next') card.classList.add('q-slide-in-next');
+      if (animDir === 'prev') card.classList.add('q-slide-in-prev');
+
+      const isFlagged = !!state.flagged[q.id];
+      const partLabel = q.part === 'A' ? 'Part A: Multiple Choice' : 'Part B: Free Response';
+
+      let html = `
+        <!-- Question Header Meta -->
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-6 border-b" style="border-color: var(--border-subtle);">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-lg text-xs font-extrabold uppercase tracking-wider"
+              style="background: var(--primary); color: #ffffff;">
+              Question ${q.id} of 67
+            </span>
+            <span class="px-3 py-1 rounded-lg border text-xs font-bold"
+              style="background: var(--accent-soft); border-color: var(--border-strong); color: var(--accent);">
+              ${partLabel}
+            </span>
+            <span class="text-xs font-semibold" style="color: var(--text-muted);">
+              ${q.lessonTitle}
+            </span>
+          </div>
+
+          <div class="flex items-center gap-2">
+            ${isFlagged ? `<span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-400/50">🚩 Flagged</span>` : ''}
+            <span class="mono text-xs px-2.5 py-1 rounded-lg border" style="background: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-muted);">
+              ${state.currentIndex + 1} / ${state.filteredIds.length} in view
+            </span>
+          </div>
+        </div>
+      `;
+
+      if (q.title) {
+        html += `<div class="text-sm font-extrabold uppercase tracking-wider mb-2" style="color: var(--accent);">${q.title}</div>`;
+      }
+
+      // Main Prompt
+      html += `<div class="text-lg sm:text-xl font-semibold leading-relaxed mb-6">${q.q}</div>`;
+
+      // Optional Data Table (Q44, Q45, Q47, Q57, Q58, Q61, Q62)
+      if (q.table) {
+        html += `
+          <div class="overflow-x-auto mb-6 rounded-2xl border" style="border-color: var(--border-strong);">
+            <table class="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr style="background: var(--primary); color: #ffffff;">
+                  ${q.table.headers.map(h => `<th class="py-3 px-4 font-bold">${h}</th>`).join('')}
+                </tr>
+              </thead>
+              <tbody>
+                ${q.table.rows.map((row, rIdx) => `
+                  <tr class="border-t" style="background: ${rIdx % 2 === 0 ? 'var(--bg-surface)' : 'var(--bg-elevated)'}; border-color: var(--border-subtle);">
+                    ${row.map(cell => `<td class="py-2.5 px-4 font-medium">${cell}</td>`).join('')}
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      // Render MCQ Options OR FRQ Subparts
+      if (q.type === 'mcq') {
+        const selected = state.mcqAnswers[q.id];
+        const hasAnswered = selected !== undefined;
+        const showFeedback = hasAnswered && state.prefs.instantFeedback;
+        const letters = ['A', 'B', 'C', 'D'];
+
+        html += `<div class="grid grid-cols-1 gap-3.5">`;
+        q.options.forEach((opt, idx) => {
+          let extraClass = '';
+          let statusIcon = '';
+          if (hasAnswered) {
+            if (showFeedback) {
+              if (idx === q.answer) {
+                extraClass = 'correct';
+                statusIcon = `<span class="text-xs font-extrabold px-2.5 py-1 rounded-lg" style="background: var(--success); color: #000;">✓ Correct</span>`;
+              } else if (idx === selected) {
+                extraClass = 'incorrect';
+                statusIcon = `<span class="text-xs font-extrabold px-2.5 py-1 rounded-lg" style="background: var(--danger); color: #fff;">✕ Your Choice</span>`;
+              }
+            } else if (idx === selected) {
+              extraClass = 'selected';
+              statusIcon = `<span class="text-xs font-bold px-2.5 py-1 rounded-lg" style="background: var(--accent); color: var(--text-inverse);">Selected</span>`;
+            }
+          }
+
+          html += `
+            <button onclick="selectMcqOption(${q.id}, ${idx})"
+              class="option-card ${extraClass} w-full text-left p-4 sm:p-5 flex items-center justify-between gap-4 cursor-pointer">
+              <div class="flex items-center gap-4">
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <span class="w-9 h-9 rounded-xl border mono font-extrabold text-sm flex items-center justify-center"
+                    style="background: var(--bg-elevated); border-color: var(--border-strong); color: var(--accent);">
+                    ${letters[idx]}
+                  </span>
+                  <span class="hidden sm:inline-block px-1.5 py-0.5 rounded text-[10px] mono opacity-60 border"
+                    style="border-color: var(--border-subtle);">
+                    Key ${idx + 1}
+                  </span>
+                </div>
+                <span class="text-base sm:text-lg font-medium">${opt}</span>
+              </div>
+              <div class="shrink-0">${statusIcon}</div>
+            </button>
+          `;
+        });
+        html += `</div>`;
+
+        // Explanation Box
+        if (showFeedback) {
+          const isRight = selected === q.answer;
+          html += `
+            <div class="mt-6 p-5 rounded-2xl border animate-workspace-in"
+              style="background: ${isRight ? 'var(--success-bg)' : 'var(--danger-bg)'}; border-color: ${isRight ? 'var(--success)' : 'var(--danger)'};">
+              <div class="flex items-center gap-2 font-extrabold text-sm mb-1.5"
+                style="color: ${isRight ? 'var(--success)' : 'var(--danger)'};">
+                <span>${isRight ? '✓ Excellent! Correct Answer' : `✕ Incorrect — Correct Answer is ${letters[q.answer]}`}</span>
+              </div>
+              <div class="text-sm leading-relaxed">${q.explanation}</div>
+            </div>
+          `;
+        }
+      } else {
+        // Free Response Question Subparts
+        const revealed = !!state.frqRevealed[q.id];
+        const savedInputs = state.frqInputs[q.id] || {};
+        const status = state.frqStatus[q.id];
+
+        html += `<div class="space-y-4">`;
+        q.subparts.forEach((sub, sIdx) => {
+          const val = savedInputs[sIdx] || '';
+          html += `
+            <div class="p-4 rounded-2xl border" style="background: var(--bg-surface); border-color: var(--border-subtle);">
+              <div class="font-bold text-sm sm:text-base mb-2.5">${sub.label}</div>
+              <textarea rows="2" placeholder="Write your working / answer here (optional)..."
+                oninput="saveFrqInput(${q.id}, ${sIdx}, this.value)"
+                class="w-full p-3 rounded-xl border text-sm focus:outline-none focus:ring-2"
+                style="background: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-main);">${val}</textarea>
+              ${revealed ? `
+                <div class="mt-3 p-3.5 rounded-xl border text-sm animate-workspace-in"
+                  style="background: var(--success-bg); border-color: var(--success);">
+                  <span class="text-xs font-extrabold uppercase tracking-wider block mb-1" style="color: var(--success);">Official Answer Key:</span>
+                  <div class="font-medium leading-relaxed">${sub.ans}</div>
+                </div>
+              ` : ''}
+            </div>
+          `;
+        });
+        html += `</div>`;
+
+        // FRQ Action Controls: Reveal Answer & Self-Grade Mastery
+        html += `
+          <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t" style="border-color: var(--border-subtle);">
+            <button onclick="toggleFrqReveal(${q.id})"
+              class="px-5 py-2.5 rounded-xl text-sm font-extrabold border hover:scale-105 transition-transform"
+              style="background: var(--accent-soft); border-color: var(--accent); color: var(--accent);">
+              ${revealed ? '🙈 Hide Model Answer' : '👁️ Reveal Model Answer & Steps (Key R)'}
+            </button>
+
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-semibold" style="color: var(--text-muted);">Self-Check:</span>
+              <button onclick="setFrqStatus(${q.id}, 'mastered')"
+                class="px-3.5 py-2 rounded-xl text-xs font-bold border transition-all"
+                style="background: ${status === 'mastered' ? 'var(--success)' : 'var(--bg-surface)'}; color: ${status === 'mastered' ? '#000' : 'var(--success)'}; border-color: var(--success);">
+                ✓ Got It
+              </button>
+              <button onclick="setFrqStatus(${q.id}, 'review')"
+                class="px-3.5 py-2 rounded-xl text-xs font-bold border transition-all"
+                style="background: ${status === 'review' ? 'var(--danger)' : 'var(--bg-surface)'}; color: ${status === 'review' ? '#fff' : 'var(--danger)'}; border-color: var(--danger);">
+                ↻ Need Review
+              </button>
+            </div>
+          </div>
+        `;
+      }
+
+      card.innerHTML = html;
+
+      // Update Bottom Bar Hints & Buttons
+      document.getElementById('mcqKeyHint').style.display = q.type === 'mcq' ? 'flex' : 'none';
+      document.getElementById('btnPrev').disabled = state.currentIndex === 0;
+      document.getElementById('btnPrev').style.opacity = state.currentIndex === 0 ? '0.45' : '1';
+      document.getElementById('btnNextText').textContent =
+        state.currentIndex === state.filteredIds.length - 1 ? 'Finish & View Report' : 'Next Question';
+
+      updateHUD();
+      saveState();
+    }
+
+    /* ========================================================================
+       8. INTERACTION HANDLERS (MCQ, FRQ, FLAG, HUD)
+       ======================================================================== */
+    function selectMcqOption(qId, optionIdx) {
+      const q = QUESTIONS.find(item => item.id === qId);
+      if (!q) return;
+
+      const wasUnanswered = state.mcqAnswers[qId] === undefined;
+      state.mcqAnswers[qId] = optionIdx;
+
+      if (optionIdx === q.answer) {
+        playTone('correct');
+        if (wasUnanswered) state.streak += 1;
+      } else {
+        playTone('wrong');
+        state.streak = 0;
+      }
+
+      renderQuestion('none');
+      renderMatrix();
+    }
+
+    function saveFrqInput(qId, subIdx, val) {
+      if (!state.frqInputs[qId]) state.frqInputs[qId] = {};
+      state.frqInputs[qId][subIdx] = val;
+      saveState();
+    }
+
+    function toggleFrqReveal(qId) {
+      playTone('click');
+      state.frqRevealed[qId] = !state.frqRevealed[qId];
+      renderQuestion('none');
+    }
+
+    function setFrqStatus(qId, status) {
+      playTone(status === 'mastered' ? 'correct' : 'click');
+      state.frqStatus[qId] = status;
+      if (status === 'mastered') state.streak += 1;
+      renderQuestion('none');
+      renderMatrix();
+    }
+
+    function toggleFlagCurrent() {
+      const qId = state.filteredIds[state.currentIndex];
+      playTone('click');
+      state.flagged[qId] = !state.flagged[qId];
+      renderQuestion('none');
+      renderMatrix();
+    }
+
+    function updateHUD() {
+      let masteredCount = 0;
+      QUESTIONS.forEach(q => {
+        if (q.type === 'mcq' && state.mcqAnswers[q.id] === q.answer) masteredCount++;
+        if (q.type === 'frq' && state.frqStatus[q.id] === 'mastered') masteredCount++;
+      });
+
+      document.getElementById('scoreDisplay').textContent = `${masteredCount} / 67`;
+      document.getElementById('streakCount').textContent = state.streak;
+
+      const pct = Math.round(((state.currentIndex + 1) / state.filteredIds.length) * 100);
+      document.getElementById('progressBarFill').style.width = `${pct}%`;
+    }
+
+    /* ========================================================================
+       9. KEYBOARD SHORTCUT CONTROLLER (1-4, A-D, ENTER, ARROWS, B, F, L)
+       ======================================================================== */
+    document.addEventListener('keydown', (e) => {
+      // Ignore keyboard shortcuts if user is typing in an input or textarea
+      const tag = document.activeElement ? document.activeElement.tagName.toLowerCase() : '';
+      const isTyping = tag === 'input' || tag === 'textarea' || tag === 'select';
+
+      // Allow Ctrl+Enter or Shift+Enter inside textarea to go to next question
+      if (isTyping) {
+        if (e.key === 'Enter' && (e.ctrlKey || e.shiftKey)) {
+          e.preventDefault();
+          document.activeElement.blur();
+          navigateQuestion(1);
+        }
+        return;
+      }
+
+      // Close open modals on Escape
+      if (e.key === 'Escape') {
+        ['settingsModal', 'formulaDrawer', 'labModal', 'summaryModal'].forEach(id => {
+          document.getElementById(id).classList.add('hidden');
+        });
+        return;
+      }
+
+      // If any modal is open, don't trigger workspace navigation
+      const anyModalOpen = ['settingsModal', 'formulaDrawer', 'labModal', 'summaryModal'].some(
+        id => !document.getElementById(id).classList.contains('hidden')
+      );
+      if (anyModalOpen) return;
+
+      // On Landing Screen: Enter starts the worksheet
+      if (!state.started) {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          startWorksheet();
+        }
+        return;
+      }
+
+      const qId = state.filteredIds[state.currentIndex];
+      const q = QUESTIONS.find(item => item.id === qId);
+
+      // MCQ Selection with 1, 2, 3, 4 or A, B, C, D
+      if (q && q.type === 'mcq') {
+        const keyMap = { '1': 0, '2': 1, '3': 2, '4': 3, 'a': 0, 'b': 1, 'c': 2, 'd': 3 };
+        const lower = e.key.toLowerCase();
+        if (lower in keyMap) {
+          // Note: 'b' selects Option B on MCQ; use 'f' to flag on MCQ or 'b' on FRQ
+          if (lower === 'b' && q.type === 'mcq') {
+            e.preventDefault();
+            selectMcqOption(q.id, 1);
+            return;
+          }
+          e.preventDefault();
+          selectMcqOption(q.id, keyMap[lower]);
+          return;
+        }
+      }
+
+      // Enter -> Move smoothly to next question
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        navigateQuestion(1);
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        navigateQuestion(1);
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        navigateQuestion(-1);
+      } else if (e.key.toLowerCase() === 'r' && q && q.type === 'frq') {
+        e.preventDefault();
+        toggleFrqReveal(q.id);
+      } else if (e.key.toLowerCase() === 'm') {
+        e.preventDefault();
+        toggleMatrix();
+      }
+    });
+
+    /* ========================================================================
+       10. CREATIVE FEATURE 1: SCIENTIFIC CHEMISTRY CALCULATOR
+       ======================================================================== */
+    function runChemCalc() {
+      const raw = document.getElementById('calcInput').value.trim();
+      const negLogEl = document.getElementById('calcNegLog');
+      const antilogEl = document.getElementById('calcAntilog');
+      const conjKEl = document.getElementById('calcConjK');
+
+      const val = Number(raw);
+      if (!raw || isNaN(val)) {
+        negLogEl.textContent = '—';
+        antilogEl.textContent = '—';
+        conjKEl.textContent = '—';
+        return;
+      }
+
+      negLogEl.textContent = val > 0 ? (-Math.log10(val)).toFixed(3) : 'N/A (x ≤ 0)';
+      antilogEl.textContent = Math.pow(10, -val).toExponential(3);
+      conjKEl.textContent = val > 0 ? (1e-14 / val).toExponential(3) : '—';
+    }
+
+    /* ========================================================================
+       11. CREATIVE FEATURE 2: INTERACTIVE TITRATION & BUFFER CURVE SIMULATOR
+       ======================================================================== */
+    function updateTitrationLab() {
+      const mode = document.getElementById('labMode').value;
+      const vol = parseFloat(document.getElementById('labVolSlider').value);
+      document.getElementById('labVolDisplay').textContent = `${vol.toFixed(1)} mL`;
+
+      // Simulate 25.0 mL of 0.10 M Acid titrated with 0.10 M NaOH (Eq pt at 25.0 mL)
+      function calcPH(v) {
+        const Va = 25.0, Ca = 0.10, Cb = 0.10;
+        const nA = Va * Ca; // 2.5 mmol
+        const nB = v * Cb;
+        const totalV = Va + v;
+
+        if (mode === 'strong') {
+          if (Math.abs(v - 25.0) < 0.01) return 7.0;
+          if (v < 25.0) {
+            const h = (nA - nB) / totalV;
+            return -Math.log10(h);
+          } else {
+            const oh = (nB - nA) / totalV;
+            return 14 + Math.log10(oh);
+          }
+        } else {
+          // Weak acid CH3COOH pKa = 4.74
+          const pKa = 4.74;
+          const Ka = Math.pow(10, -pKa);
+          if (v === 0) {
+            const h = Math.sqrt(Ka * Ca);
+            return -Math.log10(h);
+          }
+          if (v < 24.99) {
+            // Buffer zone: Henderson-Hasselbalch
+            return pKa + Math.log10(nB / (nA - nB));
+          }
+          if (Math.abs(v - 25.0) <= 0.01) {
+            // Equivalence point: hydrolysis of CH3COO-
+            const concSalt = nA / totalV;
+            const Kb = 1e-14 / Ka;
+            const oh = Math.sqrt(Kb * concSalt);
+            return 14 + Math.log10(oh); // ~8.72
+          }
+          const oh = (nB - nA) / totalV;
+          return 14 + Math.log10(oh);
+        }
+      }
+
+      // Build SVG Curve
+      let pathD = '';
+      for (let v = 0; v <= 50; v += 0.5) {
+        const pH = Math.max(0, Math.min(14, calcPH(v)));
+        const x = 45 + (v / 50) * 355;
+        const y = 225 - (pH / 14) * 205;
+        pathD += (v === 0 ? `M ${x} ${y}` : ` L ${x} ${y}`);
+      }
+      document.getElementById('titrationCurvePath').setAttribute('d', pathD);
+
+      const curPH = calcPH(vol);
+      const curX = 45 + (vol / 50) * 355;
+      const curY = 225 - (Math.max(0, Math.min(14, curPH)) / 14) * 205;
+      const marker = document.getElementById('titrationMarker');
+      marker.setAttribute('cx', curX);
+      marker.setAttribute('cy', curY);
+
+      // Update Flask Color (Phenolphthalein turns pink above pH 8.2)
+      const flask = document.getElementById('flaskVisual');
+      const stage = document.getElementById('labStageLabel');
+      flask.textContent = `pH ${curPH.toFixed(2)}`;
+
+      if (curPH < 8.2) {
+        flask.style.background = 'rgba(255, 255, 255, 0.08)';
+        flask.style.color = 'var(--text-main)';
+        if (mode === 'weak' && vol >= 2.5 && vol <= 22.5) {
+          stage.textContent = 'Buffer Zone (pH ≈ pKa ± 1)';
+        } else {
+          stage.textContent = 'Before Equivalence Point (Colourless)';
+        }
+      } else if (curPH <= 9.5) {
+        flask.style.background = 'rgba(244, 114, 182, 0.35)';
+        flask.style.color = '#fbcfe8';
+        stage.textContent = 'Endpoint Reached! (Pale Pink)';
+      } else {
+        flask.style.background = 'rgba(236, 72, 153, 0.72)';
+        flask.style.color = '#ffffff';
+        stage.textContent = 'Excess Base Added (Deep Magenta)';
+      }
+    }
+
+    /* ========================================================================
+       12. CREATIVE FEATURE 5: SUMMARY ANALYTICS & PRINTABLE STUDY SHEET
+       ======================================================================== */
+    function openSummaryModal() {
+      playTone('click');
+      const body = document.getElementById('summaryBody');
+
+      const lessons = [
+        { num: 1, name: 'Lesson 1: Strengths of Acids & Bases', qs: QUESTIONS.filter(q => q.lesson === 1) },
+        { num: 2, name: 'Lesson 2: Neutralization & Titrations', qs: QUESTIONS.filter(q => q.lesson === 2) },
+        { num: 3, name: 'Lesson 3: Buffers & Henderson-Hasselbalch', qs: QUESTIONS.filter(q => q.lesson === 3) }
+      ];
+
+      let totalMastered = 0;
+      const breakdownHtml = lessons.map(l => {
+        let m = 0;
+        l.qs.forEach(q => {
+          if (q.type === 'mcq' && state.mcqAnswers[q.id] === q.answer) m++;
+          if (q.type === 'frq' && state.frqStatus[q.id] === 'mastered') m++;
+        });
+        totalMastered += m;
+        const pct = Math.round((m / l.qs.length) * 100);
+        return `
+          <div class="p-4 rounded-2xl border" style="background: var(--bg-elevated); border-color: var(--border-subtle);">
+            <div class="flex justify-between text-sm font-bold mb-1.5">
+              <span>${l.name}</span>
+              <span class="mono" style="color: var(--accent);">${m} / ${l.qs.length} (${pct}%)</span>
+            </div>
+            <div class="w-full h-2 rounded-full overflow-hidden" style="background: var(--bg-base);">
+              <div class="h-full rounded-full" style="width: ${pct}%; background: var(--accent);"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      body.innerHTML = `
+        <div class="grid grid-cols-3 gap-3 text-center">
+          <div class="p-4 rounded-2xl border" style="background: var(--bg-elevated); border-color: var(--border-strong);">
+            <div class="text-2xl font-black mono" style="color: var(--success);">${totalMastered}/67</div>
+            <div class="text-xs mt-1" style="color: var(--text-muted);">Total Mastered</div>
+          </div>
+          <div class="p-4 rounded-2xl border" style="background: var(--bg-elevated); border-color: var(--border-strong);">
+            <div class="text-2xl font-black mono" style="color: var(--accent);">${Math.round((totalMastered/67)*100)}%</div>
+            <div class="text-xs mt-1" style="color: var(--text-muted);">Readiness Score</div>
+          </div>
+          <div class="p-4 rounded-2xl border" style="background: var(--bg-elevated); border-color: var(--border-strong);">
+            <div class="text-2xl font-black mono text-amber-400">${Object.values(state.flagged).filter(Boolean).length}</div>
+            <div class="text-xs mt-1" style="color: var(--text-muted);">Flagged Items</div>
+          </div>
+        </div>
+        <div class="space-y-3 mt-4">${breakdownHtml}</div>
+      `;
+
+      // Populate Print Area with all 67 questions & answers
+      const printEl = document.getElementById('printReportArea');
+      printEl.innerHTML = `
+        <h1 style="font-size:20px;font-weight:bold;margin-bottom:4px;">Al Kamal American International School - Al Azra</h1>
+        <h2 style="font-size:16px;margin-bottom:16px;">Grade 11 Advance Chemistry — Chapter 18 Complete Revision &amp; Answer Key</h2>
+        ${QUESTIONS.map(q => {
+          if (q.type === 'mcq') {
+            const letters = ['A', 'B', 'C', 'D'];
+            return `<div style="margin-bottom:12px;border-bottom:1px solid #ddd;padding-bottom:8px;">
+              <strong>Q${q.id}.</strong> ${q.q}<br/>
+              <em>Answer: ${letters[q.answer]}. ${q.options[q.answer]}</em> — ${q.explanation}
+            </div>`;
+          } else {
+            return `<div style="margin-bottom:14px;border-bottom:1px solid #ddd;padding-bottom:8px;">
+              <strong>Q${q.id}. ${q.title || ''}</strong><br/>${q.q}
+              <ul style="margin-top:4px;padding-left:18px;">
+                ${q.subparts.map(s => `<li><strong>${s.label}</strong> → ${s.ans}</li>`).join('')}
+              </ul>
+            </div>`;
+          }
+        }).join('')}
+      `;
+
+      document.getElementById('summaryModal').classList.remove('hidden');
+    }
+
+    function practiceMissedFromSummary() {
+      toggleDrawer('summaryModal');
+      setFilter('review');
+    }
+
+    function resetAllProgress() {
+      state.mcqAnswers = {};
+      state.frqInputs = {};
+      state.frqRevealed = {};
+      state.frqStatus = {};
+      state.flagged = {};
+      state.streak = 0;
+      state.currentIndex = 0;
+      saveState();
+      applyFilterList();
+      if (state.started) renderQuestion('next');
+      toggleDrawer('settingsModal');
+    }
+
+    // Initialize Theme & Preferences on Load
+    applyPreferences();
+  </script>
+</body>
+</html>
